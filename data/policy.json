@@ -1,0 +1,50 @@
+{
+  "name": "Copperline Consulting Group - Travel & Expense Policy (fictional)",
+  "version": "2026.1",
+  "currency": "USD",
+  "city_tiers": {
+    "tier1": ["New York", "London", "San Francisco", "Tokyo", "Singapore"],
+    "tier2": ["Chicago", "Austin", "Toronto", "Berlin", "Sydney"],
+    "tier3": ["Columbus", "Omaha", "Boise", "Leeds", "Adelaide"]
+  },
+  "default_tier": "tier3",
+  "meal_per_diem": {"tier1": 90.0, "tier2": 70.0, "tier3": 55.0},
+  "hotel_nightly_cap": {"tier1": 300.0, "tier2": 200.0, "tier3": 140.0},
+  "receipt_required_above": 75.0,
+  "receipt_exempt_categories": ["mileage"],
+  "mileage_rate_per_mile": 0.67,
+  "mileage_tolerance": 0.01,
+  "alcohol": {"requires_client_attendee": true},
+  "entertainment": {"requires_attendees": true, "max_per_attendee": 120.0},
+  "weekend": {"allowed_with_justification": true},
+  "approval_levels": [
+    {"level": "none", "max_amount": 250.0},
+    {"level": "manager", "max_amount": 1000.0},
+    {"level": "director", "max_amount": null}
+  ],
+  "split_detection": {
+    "categories": ["office_supplies", "software", "entertainment"],
+    "window_days": 3,
+    "min_piece_fraction": 0.25
+  },
+  "duplicate_detection": {"merchant_similarity": 0.80},
+  "round_number": {"min_amount": 20.0, "multiple_of": 10.0, "exclude_categories": ["mileage", "hotel", "airfare"]},
+  "benford": {"min_lines": 20, "p_value": 0.001},
+  "severity": {
+    "meal_over_per_diem": 10,
+    "hotel_over_cap": 15,
+    "missing_receipt": 10,
+    "alcohol_not_allowed": 15,
+    "entertainment_over_cap": 15,
+    "entertainment_no_attendees": 10,
+    "weekend_unjustified": 8,
+    "mileage_overclaim": 12,
+    "approval_insufficient": 20,
+    "duplicate_claim": 30,
+    "split_transaction": 30,
+    "round_amount": 5,
+    "on_leave": 35,
+    "benford_anomaly": 15
+  },
+  "risk_bands": {"low": 0, "medium": 25, "high": 50}
+}

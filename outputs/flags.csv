@@ -1,0 +1,389 @@
+line_id,report_id,employee_id,violation_type,severity,detail,key
+L00004,R0003,E001,hotel_over_cap,15,nightly rate 294.31 > cap 200.00 (tier2),L00004
+L00056,R0009,E001,alcohol_not_allowed,15,alcohol without a client attendee,L00056
+L00063,R0012,E001,missing_receipt,10,242.64 > 75.00 without receipt,L00063
+L00083,R0015,E002,weekend_unjustified,8,Sunday without justification,L00083
+L00084,R0017,E002,approval_insufficient,20,"needs manager, has 'none'",L00084
+L00095,R0019,E002,hotel_over_cap,15,nightly rate 298.12 > cap 200.00 (tier2),L00095
+L00112,R0020,E002,weekend_unjustified,8,Sunday without justification,L00112
+L00129,R0022,E002,missing_receipt,10,705.18 > 75.00 without receipt,L00129
+L00147,R0024,E003,alcohol_not_allowed,15,alcohol without a client attendee,L00147
+L00190,R0031,E003,weekend_unjustified,8,Sunday without justification,L00190
+L00205,R0035,E004,missing_receipt,10,764.60 > 75.00 without receipt,L00205
+L00267,R0045,E005,hotel_over_cap,15,nightly rate 251.58 > cap 200.00 (tier2),L00267
+L00281,R0045,E005,entertainment_no_attendees,10,no attendees listed,L00281
+L00288,R0047,E005,mileage_overclaim,12,claimed 107.10 > 121 mi x 0.67 = 81.07,L00288
+L00289,R0047,E005,hotel_over_cap,15,nightly rate 166.84 > cap 140.00 (tier3),L00289
+L00299,R0047,E005,entertainment_over_cap,15,140.41 per attendee > 120.00,L00299
+L00302,R0048,E005,hotel_over_cap,15,nightly rate 208.05 > cap 140.00 (tier3),L00302
+L00410,R0062,E006,weekend_unjustified,8,Saturday without justification,L00410
+L00412,R0064,E007,missing_receipt,10,466.09 > 75.00 without receipt,L00412
+L00413,R0064,E007,hotel_over_cap,15,nightly rate 203.14 > cap 140.00 (tier3),L00413
+L00441,R0068,E007,hotel_over_cap,15,nightly rate 281.86 > cap 200.00 (tier2),L00441
+L00479,R0073,E008,missing_receipt,10,308.27 > 75.00 without receipt,L00479
+L00483,R0072,E008,approval_insufficient,20,"needs manager, has 'none'",L00483
+L00563,R0085,E009,approval_insufficient,20,"needs manager, has 'none'",L00563
+L00628,R0092,E010,approval_insufficient,20,"needs manager, has 'none'",L00628
+L00648,R0095,E011,hotel_over_cap,15,nightly rate 403.06 > cap 300.00 (tier1),L00648
+L00653,R0095,E011,entertainment_no_attendees,10,no attendees listed,L00653
+L00661,R0098,E011,weekend_unjustified,8,Sunday without justification,L00661
+L00706,R0104,E012,missing_receipt,10,173.90 > 75.00 without receipt,L00706
+L00725,R0106,E012,entertainment_over_cap,15,156.88 per attendee > 120.00,L00725
+L00750,R0110,E012,alcohol_not_allowed,15,alcohol without a client attendee,L00750
+L00809,R0117,E013,hotel_over_cap,15,nightly rate 293.26 > cap 200.00 (tier2),L00809
+L00826,R0118,E013,missing_receipt,10,158.89 > 75.00 without receipt,L00826
+L00842,R0121,E014,alcohol_not_allowed,15,alcohol without a client attendee,L00842
+L00867,R0126,E014,weekend_unjustified,8,Saturday without justification,L00867
+L00896,R0134,E015,approval_insufficient,20,"needs manager, has 'none'",L00896
+L00916,R0138,E015,hotel_over_cap,15,nightly rate 390.80 > cap 300.00 (tier1),L00916
+L00925,R0141,E016,mileage_overclaim,12,claimed 214.67 > 268 mi x 0.67 = 179.56,L00925
+L00935,R0141,E016,alcohol_not_allowed,15,alcohol without a client attendee,L00935
+L00939,R0145,E016,approval_insufficient,20,"needs manager, has 'none'",L00939
+L00983,R0151,E017,mileage_overclaim,12,claimed 150.17 > 175 mi x 0.67 = 117.25,L00983
+L01014,R0157,E017,missing_receipt,10,376.36 > 75.00 without receipt,L01014
+L01021,R0157,E017,alcohol_not_allowed,15,alcohol without a client attendee,L01021
+L01025,R0158,E018,mileage_overclaim,12,claimed 49.43 > 60 mi x 0.67 = 40.20,L01025
+L01026,R0158,E018,hotel_over_cap,15,nightly rate 178.48 > cap 140.00 (tier3),L01026
+L01030,R0158,E018,entertainment_over_cap,15,171.69 per attendee > 120.00,L01030
+L01040,R0162,E018,hotel_over_cap,15,nightly rate 254.48 > cap 200.00 (tier2),L01040
+L01073,R0168,E019,weekend_unjustified,8,Sunday without justification,L01073
+L01099,R0173,E019,approval_insufficient,20,"needs manager, has 'none'",L01099
+L01103,R0173,E019,entertainment_no_attendees,10,no attendees listed,L01103
+L01108,R0174,E019,missing_receipt,10,122.21 > 75.00 without receipt,L01108
+L01119,R0176,E020,approval_insufficient,20,"needs manager, has 'none'",L01119
+L01132,R0177,E020,alcohol_not_allowed,15,alcohol without a client attendee,L01132
+L01166,R0184,E021,mileage_overclaim,12,claimed 165.57 > 182 mi x 0.67 = 121.94,L01166
+L01208,R0190,E021,approval_insufficient,20,"needs manager, has 'none'",L01208
+L01248,R0195,E022,entertainment_no_attendees,10,no attendees listed,L01248
+L01265,R0198,E022,missing_receipt,10,185.25 > 75.00 without receipt,L01265
+L01333,R0207,E023,missing_receipt,10,527.90 > 75.00 without receipt,L01333
+L01355,R0207,E023,entertainment_over_cap,15,136.32 per attendee > 120.00,L01355
+L01357,R0209,E023,mileage_overclaim,12,claimed 48.02 > 46 mi x 0.67 = 30.82,L01357
+L01384,R0211,E023,weekend_unjustified,8,Sunday without justification,L01384
+L01396,R0216,E024,approval_insufficient,20,"needs manager, has 'none'",L01396
+L01428,R0221,E024,alcohol_not_allowed,15,alcohol without a client attendee,L01428
+L01504,R0230,E025,weekend_unjustified,8,Saturday without justification,L01504
+L01506,R0231,E025,missing_receipt,10,246.55 > 75.00 without receipt,L01506
+L01524,R0233,E026,missing_receipt,10,256.37 > 75.00 without receipt,L01524
+L01547,R0234,E026,entertainment_over_cap,15,149.04 per attendee > 120.00,L01547
+L01580,R0238,E026,hotel_over_cap,15,nightly rate 188.83 > cap 140.00 (tier3),L01580
+L01599,R0243,E027,hotel_over_cap,15,nightly rate 295.09 > cap 200.00 (tier2),L01599
+L01620,R0245,E027,approval_insufficient,20,"needs manager, has 'none'",L01620
+L01627,R0245,E027,entertainment_no_attendees,10,no attendees listed,L01627
+L01635,R0246,E027,mileage_overclaim,12,claimed 254.60 > 281 mi x 0.67 = 188.27,L01635
+L01677,R0252,E028,weekend_unjustified,8,Saturday without justification,L01677
+L01706,R0256,E029,missing_receipt,10,144.58 > 75.00 without receipt,L01706
+L01716,R0257,E029,approval_insufficient,20,"needs manager, has 'none'",L01716
+L01733,R0257,E029,entertainment_no_attendees,10,no attendees listed,L01733
+L01770,R0265,E029,weekend_unjustified,8,Sunday without justification,L01770
+L01778,R0266,E030,alcohol_not_allowed,15,alcohol without a client attendee,L01778
+L01837,R0275,E031,hotel_over_cap,15,nightly rate 420.35 > cap 300.00 (tier1),L01837
+L01859,R0277,E031,hotel_over_cap,15,nightly rate 299.24 > cap 200.00 (tier2),L01859
+L01885,R0281,E032,hotel_over_cap,15,nightly rate 224.08 > cap 200.00 (tier2),L01885
+L01900,R0282,E032,weekend_unjustified,8,Saturday without justification,L01900
+L01927,R0286,E032,missing_receipt,10,326.66 > 75.00 without receipt,L01927
+L01985,R0298,E033,hotel_over_cap,15,nightly rate 290.44 > cap 200.00 (tier2),L01985
+L01997,R0298,E033,alcohol_not_allowed,15,alcohol without a client attendee,L01997
+L01999,R0299,E033,weekend_unjustified,8,Saturday without justification,L01999
+L02028,R0303,E033,hotel_over_cap,15,nightly rate 273.64 > cap 200.00 (tier2),L02028
+L02061,R0309,E034,entertainment_no_attendees,10,no attendees listed,L02061
+L02064,R0312,E034,mileage_overclaim,12,claimed 84.57 > 83 mi x 0.67 = 55.61,L02064
+L02144,R0320,E035,mileage_overclaim,12,claimed 38.93 > 50 mi x 0.67 = 33.50,L02144
+L02212,R0327,E036,missing_receipt,10,179.19 > 75.00 without receipt,L02212
+L02217,R0327,E036,alcohol_not_allowed,15,alcohol without a client attendee,L02217
+L02253,R0333,E037,mileage_overclaim,12,claimed 137.16 > 133 mi x 0.67 = 89.11,L02253
+L02291,R0337,E037,hotel_over_cap,15,nightly rate 358.80 > cap 300.00 (tier1),L02291
+L02303,R0337,E037,alcohol_not_allowed,15,alcohol without a client attendee,L02303
+L02316,R0339,E038,mileage_overclaim,12,claimed 244.82 > 288 mi x 0.67 = 192.96,L02316
+L02400,R0354,E040,missing_receipt,10,282.55 > 75.00 without receipt,L02400
+L02424,R0355,E040,alcohol_not_allowed,15,alcohol without a client attendee,L02424
+L02430,R0356,E040,weekend_unjustified,8,Saturday without justification,L02430
+L02510,R0369,E041,mileage_overclaim,12,claimed 91.98 > 106 mi x 0.67 = 71.02,L02510
+L02531,R0371,E042,weekend_unjustified,8,Sunday without justification,L02531
+L02546,R0374,E042,approval_insufficient,20,"needs manager, has 'none'",L02546
+L02556,R0374,E042,entertainment_no_attendees,10,no attendees listed,L02556
+L02572,R0376,E042,alcohol_not_allowed,15,alcohol without a client attendee,L02572
+L02636,R0382,E043,weekend_unjustified,8,Saturday without justification,L02636
+L02640,R0384,E044,approval_insufficient,20,"needs manager, has 'none'",L02640
+L02657,R0387,E044,missing_receipt,10,287.93 > 75.00 without receipt,L02657
+L02665,R0387,E044,alcohol_not_allowed,15,alcohol without a client attendee,L02665
+L02780,R0399,E046,alcohol_not_allowed,15,alcohol without a client attendee,L02780
+L02781,R0401,E046,mileage_overclaim,12,claimed 143.81 > 135 mi x 0.67 = 90.45,L02781
+L02814,R0406,E046,entertainment_over_cap,15,169.09 per attendee > 120.00,L02814
+L02879,R0413,E047,entertainment_over_cap,15,159.81 per attendee > 120.00,L02879
+L02881,R0414,E047,mileage_overclaim,12,claimed 233.78 > 255 mi x 0.67 = 170.85,L02881
+L02950,R0420,E048,alcohol_not_allowed,15,alcohol without a client attendee,L02950
+L02973,R0425,E049,mileage_overclaim,12,claimed 43.23 > 41 mi x 0.67 = 27.47,L02973
+L02987,R0428,E049,missing_receipt,10,496.31 > 75.00 without receipt,L02987
+L03036,R0435,E050,approval_insufficient,20,"needs manager, has 'none'",L03036
+L03059,R0437,E050,alcohol_not_allowed,15,alcohol without a client attendee,L03059
+L03065,R0437,E050,entertainment_over_cap,15,141.48 per attendee > 120.00,L03065
+L03086,R0442,E050,missing_receipt,10,170.24 > 75.00 without receipt,L03086
+L03096,R0444,E050,hotel_over_cap,15,nightly rate 280.52 > cap 200.00 (tier2),L03096
+L03135,R0448,E051,alcohol_not_allowed,15,alcohol without a client attendee,L03135
+L03144,R0452,E051,approval_insufficient,20,"needs manager, has 'none'",L03144
+L03167,R0454,E052,weekend_unjustified,8,Saturday without justification,L03167
+L03168,R0455,E052,approval_insufficient,20,"needs manager, has 'none'",L03168
+L03169,R0455,E052,missing_receipt,10,788.72 > 75.00 without receipt,L03169
+L03187,R0458,E052,missing_receipt,10,720.98 > 75.00 without receipt,L03187
+L03188,R0458,E052,missing_receipt,10,179.69 > 75.00 without receipt,L03188
+L03202,R0460,E052,entertainment_over_cap,15,137.86 per attendee > 120.00,L03202
+L03208,R0461,E052,missing_receipt,10,144.98 > 75.00 without receipt,L03208
+L03211,R0463,E053,hotel_over_cap,15,nightly rate 241.04 > cap 200.00 (tier2),L03211
+L03294,R0473,E054,missing_receipt,10,82.65 > 75.00 without receipt,L03294
+L03323,R0478,E054,missing_receipt,10,582.97 > 75.00 without receipt,L03323
+L03328,R0478,E054,entertainment_over_cap,15,162.58 per attendee > 120.00,L03328
+L03334,R0480,E055,missing_receipt,10,95.21 > 75.00 without receipt,L03334
+L03380,R0485,E055,weekend_unjustified,8,Saturday without justification,L03380
+L03385,R0488,E055,mileage_overclaim,12,claimed 116.10 > 133 mi x 0.67 = 89.11,L03385
+L03459,R0495,E057,entertainment_no_attendees,10,no attendees listed,L03459
+L03474,R0497,E057,missing_receipt,10,512.56 > 75.00 without receipt,L03474
+L03493,R0499,E057,missing_receipt,10,85.61 > 75.00 without receipt,L03493
+L03505,R0503,E058,approval_insufficient,20,"needs manager, has 'none'",L03505
+L03512,R0504,E058,weekend_unjustified,8,Saturday without justification,L03512
+L03513,R0505,E058,weekend_unjustified,8,Saturday without justification,L03513
+L03558,R0509,E058,weekend_unjustified,8,Saturday without justification,L03558
+L03609,R0517,E059,hotel_over_cap,15,nightly rate 396.08 > cap 300.00 (tier1),L03609
+L03619,R0518,E059,approval_insufficient,20,"needs manager, has 'none'",L03619
+L03642,R0523,E059,weekend_unjustified,8,Sunday without justification,L03642
+L03644,R0524,E060,hotel_over_cap,15,nightly rate 292.10 > cap 200.00 (tier2),L03644
+L03653,R0526,E060,missing_receipt,10,531.90 > 75.00 without receipt,L03653
+L03662,R0527,E060,approval_insufficient,20,"needs manager, has 'none'",L03662
+L03680,R0530,E060,weekend_unjustified,8,Sunday without justification,L03680
+L03681,R0531,E060,weekend_unjustified,8,Sunday without justification,L03681
+L03724,R0538,E061,hotel_over_cap,15,nightly rate 205.54 > cap 140.00 (tier3),L03724
+L03727,R0538,E061,alcohol_not_allowed,15,alcohol without a client attendee,L03727
+L03762,R0544,E062,mileage_overclaim,12,claimed 131.45 > 150 mi x 0.67 = 100.50,L03762
+L03824,R0556,E063,approval_insufficient,20,"needs manager, has 'none'",L03824
+L03844,R0558,E063,weekend_unjustified,8,Sunday without justification,L03844
+L03855,R0560,E063,entertainment_over_cap,15,150.95 per attendee > 120.00,L03855
+L03879,R0563,E064,entertainment_over_cap,15,162.53 per attendee > 120.00,L03879
+L03903,R0566,E064,approval_insufficient,20,"needs manager, has 'none'",L03903
+L03943,R0570,E064,approval_insufficient,20,"needs manager, has 'none'",L03943
+L03953,R0569,E064,weekend_unjustified,8,Saturday without justification,L03953
+L04032,R0584,E066,weekend_unjustified,8,Sunday without justification,L04032
+L04046,R0586,E066,missing_receipt,10,227.82 > 75.00 without receipt,L04046
+L04104,R0591,E067,missing_receipt,10,496.09 > 75.00 without receipt,L04104
+L04114,R0591,E067,alcohol_not_allowed,15,alcohol without a client attendee,L04114
+L04138,R0595,E067,missing_receipt,10,184.32 > 75.00 without receipt,L04138
+L04148,R0596,E067,missing_receipt,10,247.01 > 75.00 without receipt,L04148
+L04163,R0598,E067,weekend_unjustified,8,Saturday without justification,L04163
+L04166,R0600,E068,missing_receipt,10,169.50 > 75.00 without receipt,L04166
+L04214,R0606,E069,hotel_over_cap,15,nightly rate 436.46 > cap 300.00 (tier1),L04214
+L04228,R0608,E069,missing_receipt,10,255.56 > 75.00 without receipt,L04228
+L04277,R0617,E069,hotel_over_cap,15,nightly rate 199.32 > cap 140.00 (tier3),L04277
+L04280,R0617,E069,entertainment_over_cap,15,152.39 per attendee > 120.00,L04280
+L04285,R0617,E069,alcohol_not_allowed,15,alcohol without a client attendee,L04285
+L04353,R0627,E070,hotel_over_cap,15,nightly rate 171.35 > cap 140.00 (tier3),L04353
+L04373,R0628,E070,weekend_unjustified,8,Saturday without justification,L04373
+L04389,R0632,E071,hotel_over_cap,15,nightly rate 340.67 > cap 300.00 (tier1),L04389
+L04413,R0635,E072,approval_insufficient,20,"needs manager, has 'none'",L04413
+L04428,R0636,E072,mileage_overclaim,12,claimed 113.16 > 130 mi x 0.67 = 87.10,L04428
+L04429,R0636,E072,missing_receipt,10,178.29 > 75.00 without receipt,L04429
+L04434,R0636,E072,entertainment_over_cap,15,149.17 per attendee > 120.00,L04434
+L04446,R0637,E072,alcohol_not_allowed,15,alcohol without a client attendee,L04446
+L04452,R0638,E072,mileage_overclaim,12,claimed 101.67 > 103 mi x 0.67 = 69.01,L04452
+L04453,R0638,E072,missing_receipt,10,330.79 > 75.00 without receipt,L04453
+L04488,R0639,E072,entertainment_over_cap,15,135.62 per attendee > 120.00,L04488
+L04489,R0639,E072,missing_receipt,10,107.76 > 75.00 without receipt,L04489
+L04515,R0647,E073,hotel_over_cap,15,nightly rate 187.69 > cap 140.00 (tier3),L04515
+L04585,R0657,E075,approval_insufficient,20,"needs manager, has 'none'",L04585
+L04624,R0663,E075,alcohol_not_allowed,15,alcohol without a client attendee,L04624
+L04676,R0668,E076,entertainment_no_attendees,10,no attendees listed,L04676
+L04687,R0669,E076,missing_receipt,10,344.33 > 75.00 without receipt,L04687
+L04741,R0676,E077,mileage_overclaim,12,claimed 91.44 > 91 mi x 0.67 = 60.97,L04741
+L04877,R0696,E079,alcohol_not_allowed,15,alcohol without a client attendee,L04877
+L04928,R0706,E080,weekend_unjustified,8,Saturday without justification,L04928
+L00103,R0019,E002,meal_over_per_diem,10,meals 87.18 on 2026-09-03 > per diem 70.00,E002|2026-09-03
+L00247,R0042,E004,meal_over_per_diem,10,meals 90.06 on 2026-10-30 > per diem 55.00,E004|2026-10-30
+L00351,R0051,E006,meal_over_per_diem,10,meals 116.37 on 2026-01-09 > per diem 90.00,E006|2026-01-09
+L00367,R0054,E006,meal_over_per_diem,10,meals 92.02 on 2026-03-27 > per diem 55.00,E006|2026-03-27
+L00405,R0060,E006,meal_over_per_diem,10,meals 80.27 on 2026-08-11 > per diem 70.00,E006|2026-08-11
+L00432,R0066,E007,meal_over_per_diem,10,meals 99.14 on 2026-03-20 > per diem 70.00,E007|2026-03-20
+L00674,R0100,E011,meal_over_per_diem,10,meals 86.00 on 2026-09-25 > per diem 55.00,E011|2026-09-25
+L00723,R0106,E012,meal_over_per_diem,10,meals 101.62 on 2026-06-05 > per diem 70.00,E012|2026-06-05
+L00797,R0116,E013,meal_over_per_diem,10,meals 131.56 on 2026-08-05 > per diem 90.00,E013|2026-08-05
+L00906,R0135,E015,meal_over_per_diem,10,meals 127.63 on 2026-06-29 > per diem 70.00,E015|2026-06-29
+L01115,R0174,E019,meal_over_per_diem,10,meals 115.18 on 2026-10-22 > per diem 70.00,E019|2026-10-22
+L01128,R0177,E020,meal_over_per_diem,10,meals 99.83 on 2026-02-19 > per diem 70.00,E020|2026-02-19
+L01168,R0184,E021,meal_over_per_diem,10,meals 113.55 on 2026-01-05 > per diem 55.00,E021|2026-01-05
+L01460,R0225,E025,meal_over_per_diem,10,meals 98.94 on 2026-02-07 > per diem 70.00,E025|2026-02-07
+L01783,R0266,E030,meal_over_per_diem,10,meals 75.85 on 2026-01-23 > per diem 55.00,E030|2026-01-23
+L01977,R0297,E033,meal_over_per_diem,10,meals 120.30 on 2026-01-21 > per diem 70.00,E033|2026-01-21
+L02099,R0314,E035,meal_over_per_diem,10,meals 118.78 on 2026-03-04 > per diem 70.00,E035|2026-03-04
+L02113,R0315,E035,meal_over_per_diem,10,meals 89.10 on 2026-03-18 > per diem 55.00,E035|2026-03-18
+L02319,R0339,E038,meal_over_per_diem,10,meals 102.82 on 2026-05-20 > per diem 55.00,E038|2026-05-20
+L02358,R0345,E039,meal_over_per_diem,10,meals 104.25 on 2026-03-03 > per diem 70.00,E039|2026-03-03
+L02449,R0358,E040,meal_over_per_diem,10,meals 112.82 on 2026-05-11 > per diem 90.00,E040|2026-05-11
+L02581,R0376,E042,meal_over_per_diem,10,meals 90.22 on 2026-10-29 > per diem 55.00,E042|2026-10-29
+L02587,R0376,E042,meal_over_per_diem,10,meals 107.62 on 2026-10-31 > per diem 55.00,E042|2026-10-31
+L02690,R0390,E044,meal_over_per_diem,10,meals 116.74 on 2026-10-28 > per diem 70.00,E044|2026-10-28
+L02693,R0390,E044,meal_over_per_diem,10,meals 126.43 on 2026-10-29 > per diem 70.00,E044|2026-10-29
+L03147,R0452,E051,meal_over_per_diem,10,meals 103.55 on 2026-08-24 > per diem 70.00,E051|2026-08-24
+L03193,R0458,E052,meal_over_per_diem,10,meals 128.28 on 2026-05-21 > per diem 70.00,E052|2026-05-21
+L03222,R0464,E053,meal_over_per_diem,10,meals 97.76 on 2026-03-09 > per diem 55.00,E053|2026-03-09
+L03360,R0483,E055,meal_over_per_diem,10,meals 101.78 on 2026-05-13 > per diem 70.00,E055|2026-05-13
+L03417,R0490,E056,meal_over_per_diem,10,meals 100.41 on 2026-02-06 > per diem 90.00,E056|2026-02-06
+L03456,R0495,E057,meal_over_per_diem,10,meals 117.82 on 2026-03-10 > per diem 70.00,E057|2026-03-10
+L03523,R0506,E058,meal_over_per_diem,10,meals 114.77 on 2026-03-10 > per diem 55.00,E058|2026-03-10
+L03603,R0516,E059,meal_over_per_diem,10,meals 129.81 on 2026-03-26 > per diem 90.00,E059|2026-03-26
+L03627,R0520,E059,meal_over_per_diem,10,meals 108.87 on 2026-07-28 > per diem 90.00,E059|2026-07-28
+L03693,R0532,E060,meal_over_per_diem,10,meals 124.74 on 2026-08-14 > per diem 90.00,E060|2026-08-14
+L03770,R0544,E062,meal_over_per_diem,10,meals 74.36 on 2026-04-22 > per diem 55.00,E062|2026-04-22
+L03831,R0556,E063,meal_over_per_diem,10,meals 100.18 on 2026-06-02 > per diem 70.00,E063|2026-06-02
+L04448,R0637,E072,meal_over_per_diem,10,meals 127.35 on 2026-04-29 > per diem 70.00,E072|2026-04-29
+L04700,R0669,E076,meal_over_per_diem,10,meals 118.60 on 2026-06-11 > per diem 70.00,E076|2026-06-11
+L04769,R0678,E077,meal_over_per_diem,10,meals 107.59 on 2026-09-17 > per diem 90.00,E077|2026-09-17
+L00038,R0008,E001,on_leave,35,dated 2026-09-04 during leave 2026-09-02..2026-09-10,L00038
+L00039,R0008,E001,on_leave,35,dated 2026-09-08 during leave 2026-09-02..2026-09-10,L00039
+L00191,R0032,E003,on_leave,35,dated 2026-08-10 during leave 2026-08-09..2026-08-13,L00191
+L00879,R0129,E014,on_leave,35,dated 2026-08-31 during leave 2026-08-29..2026-09-02,L00879
+L01086,R0171,E019,on_leave,35,dated 2026-06-08 during leave 2026-05-31..2026-06-09,L01086
+L01412,R0217,E024,on_leave,35,dated 2026-05-22 during leave 2026-05-20..2026-05-29,L01412
+L01483,R0227,E025,on_leave,35,dated 2026-04-06 during leave 2026-04-04..2026-04-08,L01483
+L01593,R0239,E026,on_leave,35,dated 2026-09-21 during leave 2026-09-20..2026-09-24,L01593
+L01594,R0240,E027,on_leave,35,dated 2026-01-08 during leave 2026-01-07..2026-01-16,L01594
+L01962,R0292,E032,on_leave,35,dated 2026-09-28 during leave 2026-09-27..2026-10-04,L01962
+L01963,R0293,E032,on_leave,35,dated 2026-10-01 during leave 2026-09-27..2026-10-04,L01963
+L02390,R0348,E039,on_leave,35,dated 2026-04-06 during leave 2026-04-02..2026-04-12,L02390
+L02397,R0352,E040,on_leave,35,dated 2026-02-18 during leave 2026-02-13..2026-02-20,L02397
+L02508,R0368,E041,on_leave,35,dated 2026-08-04 during leave 2026-07-30..2026-08-05,L02508
+L02533,R0372,E042,on_leave,35,dated 2026-04-15 during leave 2026-04-14..2026-04-18,L02533
+L02720,R0394,E045,on_leave,35,dated 2026-06-10 during leave 2026-06-09..2026-06-19,L02720
+L02967,R0422,E048,on_leave,35,dated 2026-07-16 during leave 2026-07-12..2026-07-17,L02967
+L03186,R0457,E052,on_leave,35,dated 2026-04-01 during leave 2026-03-27..2026-04-05,L03186
+L03492,R0499,E057,on_leave,35,dated 2026-07-10 during leave 2026-07-04..2026-07-11,L03492
+L03736,R0539,E061,on_leave,35,dated 2026-05-21 during leave 2026-05-14..2026-05-23,L03736
+L03812,R0554,E063,on_leave,35,dated 2026-02-24 during leave 2026-02-18..2026-02-26,L03812
+L03940,R0569,E064,on_leave,35,dated 2026-09-08 during leave 2026-09-08..2026-09-12,L03940
+L03941,R0569,E064,on_leave,35,dated 2026-09-10 during leave 2026-09-08..2026-09-12,L03941
+L04164,R0599,E068,on_leave,35,dated 2026-01-27 during leave 2026-01-25..2026-01-28,L04164
+L04386,R0630,E071,on_leave,35,dated 2026-04-21 during leave 2026-04-18..2026-04-25,L04386
+L00048,R0010,E001,duplicate_claim,30,"duplicate of L00047 ('Gridline Cabs' ~ 'gridline cabs.', similarity 1.00)",L00047|L00048
+L00197,R0034,E003,duplicate_claim,30,"duplicate of L00196 ('Swiftline Taxi' ~ 'Swiftline  Taxi', similarity 1.00)",L00196|L00197
+L00236,R0041,E004,duplicate_claim,30,"duplicate of L00235 ('Beacon Car Service' ~ 'Beacon Car Service #2', similarity 1.00)",L00235|L00236
+L00348,R0052,E006,duplicate_claim,30,"duplicate of L00347 ('Swiftline Taxi' ~ 'SWIFTLINE TAXI', similarity 1.00)",L00347|L00348
+L00376,R0055,E006,duplicate_claim,30,"duplicate of L00372 ('Lumen Suites' ~ 'Lumen  Suites', similarity 1.00)",L00372|L00376
+L00444,R0069,E007,duplicate_claim,30,"duplicate of L00440 ('Bluecrest Airways' ~ 'Bluecrest  Airways', similarity 1.00)",L00440|L00444
+L01259,R0197,E022,duplicate_claim,30,"duplicate of L01258 ('MetroGlide Rides' ~ 'METROGLIDE RIDES', similarity 1.00)",L01258|L01259
+L01301,R0202,E022,duplicate_claim,30,"duplicate of L01299 ('Gridline Cabs' ~ 'Gridline Cabs Inc', similarity 1.00)",L01299|L01301
+L01328,R0206,E023,duplicate_claim,30,"duplicate of L01327 ('MetroGlide Rides' ~ 'METROGLIDE RIDES', similarity 1.00)",L01327|L01328
+L01684,R0254,E028,duplicate_claim,30,"duplicate of L01680 ('Maple Court Hotel' ~ 'Maple Court Hotel #2', similarity 1.00)",L01680|L01684
+L01747,R0263,E029,duplicate_claim,30,"duplicate of L01742 ('Bluecrest Airways' ~ 'Bluecrest Airways Inc', similarity 1.00)",L01742|L01747
+L01751,R0263,E029,duplicate_claim,30,"duplicate of L01750 ('Swiftline Taxi' ~ 'SWIFTLINE TAXI', similarity 1.00)",L01750|L01751
+L01762,R0265,E029,duplicate_claim,30,"duplicate of L01760 ('Gridline Cabs' ~ 'GRIDLINE CABS', similarity 1.00)",L01760|L01762
+L01970,R0294,E032,duplicate_claim,30,"duplicate of L01966 ('Maple Court Hotel' ~ 'Maple Court Hotel Inc', similarity 1.00)",L01966|L01970
+L02062,R0310,E034,duplicate_claim,30,"duplicate of L02059 ('MetroGlide Rides' ~ 'METROGLIDE RIDES', similarity 1.00)",L02059|L02062
+L02229,R0329,E036,duplicate_claim,30,"duplicate of L02228 ('Swiftline Taxi' ~ 'Swiftline Taxi #2', similarity 1.00)",L02228|L02229
+L02798,R0405,E046,duplicate_claim,30,"duplicate of L02795 ('Maple Court Hotel' ~ 'maple court hotel.', similarity 1.00)",L02795|L02798
+L02851,R0412,E047,duplicate_claim,30,"duplicate of L02850 ('Beacon Car Service' ~ 'Beacon Car Service Inc', similarity 1.00)",L02850|L02851
+L02900,R0415,E047,duplicate_claim,30,"duplicate of L02894 ('Maple Court Hotel' ~ 'Maple  Court  Hotel', similarity 1.00)",L02894|L02900
+L02938,R0419,E048,duplicate_claim,30,"duplicate of L02937 ('Gridline Cabs' ~ 'GRIDLINE CABS', similarity 1.00)",L02937|L02938
+L02979,R0426,E049,duplicate_claim,30,"duplicate of L02978 ('Swiftline Taxi' ~ 'swiftline taxi.', similarity 1.00)",L02978|L02979
+L03283,R0469,E053,duplicate_claim,30,"duplicate of L03282 ('MetroGlide Rides' ~ 'MetroGlide  Rides', similarity 1.00)",L03282|L03283
+L03330,R0479,E054,duplicate_claim,30,"duplicate of L03324 ('Granite Inn' ~ 'Granite  Inn', similarity 1.00)",L03324|L03330
+L03931,R0568,E064,duplicate_claim,30,"duplicate of L03924 ('Skyward Air' ~ 'Skyward Air Inc', similarity 1.00)",L03924|L03931
+L03974,R0576,E065,duplicate_claim,30,"duplicate of L03973 ('Gridline Cabs' ~ 'GRIDLINE CABS', similarity 1.00)",L03973|L03974
+L04012,R0577,E065,duplicate_claim,30,"duplicate of L04011 ('Gridline Cabs' ~ 'GRIDLINE CABS', similarity 1.00)",L04011|L04012
+L04223,R0607,E069,duplicate_claim,30,"duplicate of L04222 ('Gridline Cabs' ~ 'Gridline  Cabs', similarity 1.00)",L04222|L04223
+L04340,R0626,E070,duplicate_claim,30,"duplicate of L04334 ('Meridian Wings' ~ 'Meridian Wings #2', similarity 1.00)",L04334|L04340
+L04764,R0679,E077,duplicate_claim,30,"duplicate of L04762 ('Swiftline Taxi' ~ 'swiftline taxi.', similarity 1.00)",L04762|L04764
+L04819,R0688,E078,duplicate_claim,30,"duplicate of L04817 ('Swiftline Taxi' ~ 'Swiftline Taxi #2', similarity 1.00)",L04817|L04819
+L00068,R0013,E002,split_transaction,30,2 claims at 'DeskPoint Office' total 364.52 > approval limit 250,L00068
+L00069,R0013,E002,split_transaction,30,2 claims at 'DeskPoint Office' total 364.52 > approval limit 250,L00068
+L00398,R0059,E006,split_transaction,30,2 claims at 'Paperhaus Supplies' total 415.57 > approval limit 250,L00398
+L00399,R0059,E006,split_transaction,30,2 claims at 'Paperhaus Supplies' total 415.57 > approval limit 250,L00398
+L00518,R0077,E008,split_transaction,30,2 claims at 'CloudLeaf Software' total 1806.17 > approval limit 1000,L00518
+L00519,R0077,E008,split_transaction,30,2 claims at 'CloudLeaf Software' total 1806.17 > approval limit 1000,L00518
+L00550,R0082,E009,split_transaction,30,3 claims at 'Bytewise Licensing' total 2166.04 > approval limit 1000,L00550
+L00551,R0082,E009,split_transaction,30,3 claims at 'Bytewise Licensing' total 2166.04 > approval limit 1000,L00550
+L00552,R0082,E009,split_transaction,30,3 claims at 'Bytewise Licensing' total 2166.04 > approval limit 1000,L00550
+L00760,R0111,E013,split_transaction,30,2 claims at 'Quillstack Apps' total 1563.53 > approval limit 1000,L00760
+L00761,R0111,E013,split_transaction,30,2 claims at 'Quillstack Apps' total 1563.53 > approval limit 1000,L00760
+L00979,R0148,E016,split_transaction,30,2 claims at 'InkWell Stationers' total 344.55 > approval limit 250,L00979
+L00980,R0148,E016,split_transaction,30,2 claims at 'InkWell Stationers' total 344.55 > approval limit 250,L00979
+L01449,R0224,E025,split_transaction,30,2 claims at 'Bytewise Licensing' total 1903.04 > approval limit 1000,L01449
+L01450,R0224,E025,split_transaction,30,2 claims at 'Bytewise Licensing' total 1903.04 > approval limit 1000,L01449
+L01451,R0224,E025,split_transaction,30,2 claims at 'CloudLeaf Software' total 1941.27 > approval limit 1000,L01451
+L01452,R0224,E025,split_transaction,30,2 claims at 'CloudLeaf Software' total 1941.27 > approval limit 1000,L01451
+L01500,R0229,E025,split_transaction,30,3 claims at 'CloudLeaf Software' total 2046.45 > approval limit 1000,L01500
+L01501,R0229,E025,split_transaction,30,3 claims at 'CloudLeaf Software' total 2046.45 > approval limit 1000,L01500
+L01502,R0229,E025,split_transaction,30,3 claims at 'CloudLeaf Software' total 2046.45 > approval limit 1000,L01500
+L01659,R0250,E028,split_transaction,30,2 claims at 'DeskPoint Office' total 271.86 > approval limit 250,L01659
+L01660,R0250,E028,split_transaction,30,2 claims at 'DeskPoint Office' total 271.86 > approval limit 250,L01659
+L01816,R0271,E030,split_transaction,30,3 claims at 'Bytewise Licensing' total 1944.96 > approval limit 1000,L01816
+L01817,R0271,E030,split_transaction,30,3 claims at 'Bytewise Licensing' total 1944.96 > approval limit 1000,L01816
+L01818,R0271,E030,split_transaction,30,3 claims at 'Bytewise Licensing' total 1944.96 > approval limit 1000,L01816
+L02395,R0351,E040,split_transaction,30,2 claims at 'DeskPoint Office' total 356.83 > approval limit 250,L02395
+L02396,R0351,E040,split_transaction,30,2 claims at 'DeskPoint Office' total 356.83 > approval limit 250,L02395
+L02827,R0408,E046,split_transaction,30,2 claims at 'DeskPoint Office' total 378.91 > approval limit 250,L02827
+L02828,R0408,E046,split_transaction,30,2 claims at 'DeskPoint Office' total 378.91 > approval limit 250,L02827
+L02965,R0421,E048,split_transaction,30,2 claims at 'Paperhaus Supplies' total 386.01 > approval limit 250,L02965
+L02966,R0421,E048,split_transaction,30,2 claims at 'Paperhaus Supplies' total 386.01 > approval limit 250,L02965
+L03106,R0445,E051,split_transaction,30,3 claims at 'CloudLeaf Software' total 1877.53 > approval limit 1000,L03106
+L03107,R0445,E051,split_transaction,30,3 claims at 'CloudLeaf Software' total 1877.53 > approval limit 1000,L03106
+L03108,R0445,E051,split_transaction,30,3 claims at 'CloudLeaf Software' total 1877.53 > approval limit 1000,L03106
+L03165,R0453,E051,split_transaction,30,2 claims at 'Paperhaus Supplies' total 401.08 > approval limit 250,L03165
+L03166,R0453,E051,split_transaction,30,2 claims at 'Paperhaus Supplies' total 401.08 > approval limit 250,L03165
+L03581,R0513,E058,split_transaction,30,2 claims at 'InkWell Stationers' total 466.66 > approval limit 250,L03581
+L03582,R0513,E058,split_transaction,30,2 claims at 'InkWell Stationers' total 466.66 > approval limit 250,L03581
+L04121,R0592,E067,split_transaction,30,2 claims at 'InkWell Stationers' total 420.32 > approval limit 250,L04121
+L04122,R0592,E067,split_transaction,30,2 claims at 'InkWell Stationers' total 420.32 > approval limit 250,L04121
+L04581,R0654,E074,split_transaction,30,2 claims at 'DeskPoint Office' total 444.76 > approval limit 250,L04581
+L04582,R0654,E074,split_transaction,30,2 claims at 'DeskPoint Office' total 444.76 > approval limit 250,L04581
+L04614,R0661,E075,split_transaction,30,3 claims at 'Quillstack Apps' total 2355.02 > approval limit 1000,L04614
+L04615,R0661,E075,split_transaction,30,3 claims at 'Quillstack Apps' total 2355.02 > approval limit 1000,L04614
+L04616,R0661,E075,split_transaction,30,3 claims at 'Quillstack Apps' total 2355.02 > approval limit 1000,L04614
+L04639,R0664,E075,split_transaction,30,3 claims at 'Quillstack Apps' total 1915.46 > approval limit 1000,L04639
+L04644,R0664,E075,split_transaction,30,3 claims at 'Quillstack Apps' total 1915.46 > approval limit 1000,L04639
+L04650,R0664,E075,split_transaction,30,3 claims at 'Quillstack Apps' total 1915.46 > approval limit 1000,L04639
+L00184,R0030,E003,round_amount,5,suspiciously round amount 30.00,L00184
+L00502,R0076,E008,round_amount,5,suspiciously round amount 30.00,L00502
+L00537,R0080,E009,round_amount,5,suspiciously round amount 40.00,L00537
+L00573,R0086,E009,round_amount,5,suspiciously round amount 20.00,L00573
+L00597,R0089,E010,round_amount,5,suspiciously round amount 40.00,L00597
+L00866,R0125,E014,round_amount,5,suspiciously round amount 40.00,L00866
+L01038,R0161,E018,round_amount,5,suspiciously round amount 20.00,L01038
+L01063,R0165,E018,round_amount,5,suspiciously round amount 30.00,L01063
+L01142,R0180,E020,round_amount,5,suspiciously round amount 50.00,L01142
+L01171,R0184,E021,round_amount,5,suspiciously round amount 30.00,L01171
+L01205,R0187,E021,round_amount,5,suspiciously round amount 40.00,L01205
+L01273,R0198,E022,round_amount,5,suspiciously round amount 30.00,L01273
+L01419,R0220,E024,round_amount,5,suspiciously round amount 200.00,L01419
+L01426,R0221,E024,round_amount,5,suspiciously round amount 40.00,L01426
+L01724,R0258,E029,round_amount,5,suspiciously round amount 40.00,L01724
+L01844,R0275,E031,round_amount,5,suspiciously round amount 30.00,L01844
+L02000,R0300,E033,round_amount,5,suspiciously round amount 20.00,L02000
+L02023,R0302,E033,round_amount,5,suspiciously round amount 30.00,L02023
+L02037,R0304,E033,round_amount,5,suspiciously round amount 30.00,L02037
+L02078,R0312,E034,round_amount,5,suspiciously round amount 50.00,L02078
+L02153,R0321,E036,round_amount,5,suspiciously round amount 40.00,L02153
+L02162,R0323,E036,round_amount,5,suspiciously round amount 40.00,L02162
+L02165,R0322,E036,round_amount,5,suspiciously round amount 50.00,L02165
+L02171,R0324,E036,round_amount,5,suspiciously round amount 20.00,L02171
+L02200,R0326,E036,round_amount,5,suspiciously round amount 50.00,L02200
+L02371,R0346,E039,round_amount,5,suspiciously round amount 40.00,L02371
+L02468,R0360,E040,round_amount,5,suspiciously round amount 30.00,L02468
+L02501,R0366,E041,round_amount,5,suspiciously round amount 40.00,L02501
+L02537,R0373,E042,round_amount,5,suspiciously round amount 30.00,L02537
+L02611,R0379,E043,round_amount,5,suspiciously round amount 20.00,L02611
+L02674,R0388,E044,round_amount,5,suspiciously round amount 30.00,L02674
+L02683,R0389,E044,round_amount,5,suspiciously round amount 30.00,L02683
+L02785,R0401,E046,round_amount,5,suspiciously round amount 50.00,L02785
+L02793,R0403,E046,round_amount,5,suspiciously round amount 220.00,L02793
+L03148,R0452,E051,round_amount,5,suspiciously round amount 30.00,L03148
+L03181,R0455,E052,round_amount,5,suspiciously round amount 50.00,L03181
+L03209,R0462,E053,round_amount,5,suspiciously round amount 20.00,L03209
+L03494,R0500,E057,round_amount,5,suspiciously round amount 40.00,L03494
+L03593,R0514,E059,round_amount,5,suspiciously round amount 50.00,L03593
+L03611,R0517,E059,round_amount,5,suspiciously round amount 40.00,L03611
+L03651,R0524,E060,round_amount,5,suspiciously round amount 40.00,L03651
+L03660,R0526,E060,round_amount,5,suspiciously round amount 40.00,L03660
+L03784,R0545,E062,round_amount,5,suspiciously round amount 50.00,L03784
+L03789,R0548,E062,round_amount,5,suspiciously round amount 40.00,L03789
+L04109,R0591,E067,round_amount,5,suspiciously round amount 40.00,L04109
+L04174,R0601,E068,round_amount,5,suspiciously round amount 20.00,L04174
+L04497,R0642,E072,round_amount,5,suspiciously round amount 30.00,L04497
+L04583,R0656,E074,round_amount,5,suspiciously round amount 20.00,L04583
+L04596,R0657,E075,round_amount,5,suspiciously round amount 40.00,L04596
+L04871,R0696,E079,round_amount,5,suspiciously round amount 30.00,L04871

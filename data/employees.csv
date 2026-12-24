@@ -1,0 +1,81 @@
+employee_id,name,department,grade
+E001,Jordan Holloway,Audit,Senior Consultant
+E002,Riley Oakes,Strategy,Manager
+E003,Morgan Fairbank,Technology,Director
+E004,Casey Marlowe,Operations,Consultant
+E005,Quinn Dunmore,Advisory,Senior Consultant
+E006,Rowan Kettering,Audit,Manager
+E007,Sasha Brightwater,Strategy,Director
+E008,Taylor Ingram,Technology,Consultant
+E009,Emery Pemberton,Operations,Senior Consultant
+E010,Harper Greaves,Advisory,Manager
+E011,Kai Northcott,Audit,Director
+E012,Logan Elsworth,Strategy,Consultant
+E013,Noa Lindqvist,Technology,Senior Consultant
+E014,Parker Calloway,Operations,Manager
+E015,Reese Jessop,Advisory,Director
+E016,Sky Ashdown,Audit,Consultant
+E017,Tatum Holloway,Strategy,Senior Consultant
+E018,Wren Oakes,Technology,Manager
+E019,Zion Fairbank,Operations,Director
+E020,Avery Marlowe,Advisory,Consultant
+E021,Jordan Dunmore,Audit,Senior Consultant
+E022,Riley Kettering,Strategy,Manager
+E023,Morgan Brightwater,Technology,Director
+E024,Casey Ingram,Operations,Consultant
+E025,Quinn Pemberton,Advisory,Senior Consultant
+E026,Rowan Greaves,Audit,Manager
+E027,Sasha Northcott,Strategy,Director
+E028,Taylor Elsworth,Technology,Consultant
+E029,Emery Lindqvist,Operations,Senior Consultant
+E030,Harper Calloway,Advisory,Manager
+E031,Kai Jessop,Audit,Director
+E032,Logan Ashdown,Strategy,Consultant
+E033,Noa Holloway,Technology,Senior Consultant
+E034,Parker Oakes,Operations,Manager
+E035,Reese Fairbank,Advisory,Director
+E036,Sky Marlowe,Audit,Consultant
+E037,Tatum Dunmore,Strategy,Senior Consultant
+E038,Wren Kettering,Technology,Manager
+E039,Zion Brightwater,Operations,Director
+E040,Avery Ingram,Advisory,Consultant
+E041,Jordan Pemberton,Audit,Senior Consultant
+E042,Riley Greaves,Strategy,Manager
+E043,Morgan Northcott,Technology,Director
+E044,Casey Elsworth,Operations,Consultant
+E045,Quinn Lindqvist,Advisory,Senior Consultant
+E046,Rowan Calloway,Audit,Manager
+E047,Sasha Jessop,Strategy,Director
+E048,Taylor Ashdown,Technology,Consultant
+E049,Emery Holloway,Operations,Senior Consultant
+E050,Harper Oakes,Advisory,Manager
+E051,Kai Fairbank,Audit,Director
+E052,Logan Marlowe,Strategy,Consultant
+E053,Noa Dunmore,Technology,Senior Consultant
+E054,Parker Kettering,Operations,Manager
+E055,Reese Brightwater,Advisory,Director
+E056,Sky Ingram,Audit,Consultant
+E057,Tatum Pemberton,Strategy,Senior Consultant
+E058,Wren Greaves,Technology,Manager
+E059,Zion Northcott,Operations,Director
+E060,Avery Elsworth,Advisory,Consultant
+E061,Jordan Lindqvist,Audit,Senior Consultant
+E062,Riley Calloway,Strategy,Manager
+E063,Morgan Jessop,Technology,Director
+E064,Casey Ashdown,Operations,Consultant
+E065,Quinn Holloway,Advisory,Senior Consultant
+E066,Rowan Oakes,Audit,Manager
+E067,Sasha Fairbank,Strategy,Director
+E068,Taylor Marlowe,Technology,Consultant
+E069,Emery Dunmore,Operations,Senior Consultant
+E070,Harper Kettering,Advisory,Manager
+E071,Kai Brightwater,Audit,Director
+E072,Logan Ingram,Strategy,Consultant
+E073,Noa Pemberton,Technology,Senior Consultant
+E074,Parker Greaves,Operations,Manager
+E075,Reese Northcott,Advisory,Director
+E076,Sky Elsworth,Audit,Consultant
+E077,Tatum Lindqvist,Strategy,Senior Consultant
+E078,Wren Calloway,Technology,Manager
+E079,Zion Jessop,Operations,Director
+E080,Avery Ashdown,Advisory,Consultant

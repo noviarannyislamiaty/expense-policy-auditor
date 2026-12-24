@@ -1,0 +1,204 @@
+{
+  "lines": 4961,
+  "reports": 711,
+  "employees": 80,
+  "total_amount": 487886.01,
+  "flags": 388,
+  "flagged_lines": 388,
+  "flagged_amount": 90312.33,
+  "violations_by_type": {
+    "round_amount": 50,
+    "split_transaction": 48,
+    "missing_receipt": 40,
+    "meal_over_per_diem": 40,
+    "hotel_over_cap": 30,
+    "weekend_unjustified": 30,
+    "duplicate_claim": 30,
+    "alcohol_not_allowed": 25,
+    "approval_insufficient": 25,
+    "on_leave": 25,
+    "mileage_overclaim": 20,
+    "entertainment_over_cap": 15,
+    "entertainment_no_attendees": 10
+  },
+  "risk_bands": {
+    "low": 598,
+    "medium": 100,
+    "high": 13
+  },
+  "benford_flagged_employees": [
+    "E024",
+    "E025",
+    "E032",
+    "E078"
+  ],
+  "benford_global_mad": 0.0149,
+  "benford_global_conformity": "marginally acceptable conformity",
+  "detection_metrics": [
+    {
+      "violation_type": "alcohol_not_allowed",
+      "truth": 25,
+      "predicted": 25,
+      "tp": 25,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "violation_type": "approval_insufficient",
+      "truth": 25,
+      "predicted": 25,
+      "tp": 25,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "violation_type": "benford_anomaly",
+      "truth": 3,
+      "predicted": 4,
+      "tp": 3,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1": 0.857
+    },
+    {
+      "violation_type": "duplicate_claim",
+      "truth": 30,
+      "predicted": 30,
+      "tp": 30,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "violation_type": "entertainment_no_attendees",
+      "truth": 10,
+      "predicted": 10,
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "violation_type": "entertainment_over_cap",
+      "truth": 15,
+      "predicted": 15,
+      "tp": 15,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "violation_type": "hotel_over_cap",
+      "truth": 30,
+      "predicted": 30,
+      "tp": 30,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "violation_type": "meal_over_per_diem",
+      "truth": 40,
+      "predicted": 40,
+      "tp": 40,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "violation_type": "mileage_overclaim",
+      "truth": 20,
+      "predicted": 20,
+      "tp": 20,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "violation_type": "missing_receipt",
+      "truth": 40,
+      "predicted": 40,
+      "tp": 40,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "violation_type": "on_leave",
+      "truth": 25,
+      "predicted": 25,
+      "tp": 25,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "violation_type": "round_amount",
+      "truth": 30,
+      "predicted": 50,
+      "tp": 30,
+      "fp": 20,
+      "fn": 0,
+      "precision": 0.6,
+      "recall": 1.0,
+      "f1": 0.75
+    },
+    {
+      "violation_type": "split_transaction",
+      "truth": 45,
+      "predicted": 48,
+      "tp": 45,
+      "fp": 3,
+      "fn": 0,
+      "precision": 0.938,
+      "recall": 1.0,
+      "f1": 0.968
+    },
+    {
+      "violation_type": "weekend_unjustified",
+      "truth": 30,
+      "predicted": 30,
+      "tp": 30,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "violation_type": "ALL (micro)",
+      "truth": 368,
+      "predicted": 392,
+      "tp": 368,
+      "fp": 24,
+      "fn": 0,
+      "precision": 0.939,
+      "recall": 1.0,
+      "f1": 0.968
+    }
+  ]
+}

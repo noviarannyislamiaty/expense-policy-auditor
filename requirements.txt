@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+openpyxl
+fastapi
+pydantic
+httpx
+pytest
+# optional: pyyaml (only for .yaml policies), uvicorn (to serve the API)

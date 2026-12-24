@@ -1,0 +1,712 @@
+report_id,employee_id,lines,total_amount,first_date,last_date,n_flags,risk_score,risk_band,reasons
+R0224,E025,4,3844.31,2026-01-16,2026-01-30,4,90,high,split_transaction x4: 2 claims at 'Bytewise Licensing' total 1903.04 > approval limit 1000; benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0229,E025,4,2267.38,2026-06-01,2026-06-23,3,75,high,split_transaction x3: 3 claims at 'CloudLeaf Software' total 2046.45 > approval limit 1000; benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0661,E075,3,2355.02,2026-07-30,2026-07-31,3,60,high,split_transaction x3: 3 claims at 'Quillstack Apps' total 2355.02 > approval limit 1000
+R0082,E009,5,2208.92,2026-04-01,2026-04-03,3,60,high,split_transaction x3: 3 claims at 'Bytewise Licensing' total 2166.04 > approval limit 1000
+R0445,E051,4,2026.86,2026-01-13,2026-01-26,3,60,high,split_transaction x3: 3 claims at 'CloudLeaf Software' total 1877.53 > approval limit 1000
+R0271,E030,3,1944.96,2026-10-26,2026-10-27,3,60,high,split_transaction x3: 3 claims at 'Bytewise Licensing' total 1944.96 > approval limit 1000
+R0664,E075,3,1915.46,2026-11-02,2026-11-04,3,60,high,split_transaction x3: 3 claims at 'Quillstack Apps' total 1915.46 > approval limit 1000
+R0569,E064,3,133.97,2026-09-08,2026-09-26,3,60,high,on_leave x2: dated 2026-09-08 during leave 2026-09-08..2026-09-12; weekend_unjustified x1: Saturday without justification
+R0008,E001,2,65.47,2026-09-04,2026-09-08,2,52,high,on_leave x2: dated 2026-09-04 during leave 2026-09-02..2026-09-10
+R0292,E032,4,210.46,2026-09-15,2026-09-28,1,50,high,on_leave x1: dated 2026-09-28 during leave 2026-09-27..2026-10-04; benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0217,E024,3,164.23,2026-05-11,2026-05-22,1,50,high,on_leave x1: dated 2026-05-22 during leave 2026-05-20..2026-05-29; benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0227,E025,1,48.05,2026-04-06,2026-04-06,1,50,high,on_leave x1: dated 2026-04-06 during leave 2026-04-04..2026-04-08; benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0293,E032,1,27.72,2026-10-01,2026-10-01,1,50,high,on_leave x1: dated 2026-10-01 during leave 2026-09-27..2026-10-04; benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0077,E008,2,1806.17,2026-11-23,2026-11-24,2,45,medium,split_transaction x2: 2 claims at 'CloudLeaf Software' total 1806.17 > approval limit 1000
+R0111,E013,2,1563.53,2026-01-14,2026-01-15,2,45,medium,split_transaction x2: 2 claims at 'Quillstack Apps' total 1563.53 > approval limit 1000
+R0654,E074,3,1335.56,2026-09-11,2026-09-18,2,45,medium,split_transaction x2: 2 claims at 'DeskPoint Office' total 444.76 > approval limit 250
+R0617,E069,10,971.63,2026-08-25,2026-08-26,3,45,medium,alcohol_not_allowed x1: alcohol without a client attendee; entertainment_over_cap x1: 152.39 per attendee > 120.00; hotel_over_cap x1: nightly rate 199.32 > cap 140.00 (tier3)
+R0059,E006,3,527.89,2026-07-07,2026-07-23,2,45,medium,split_transaction x2: 2 claims at 'Paperhaus Supplies' total 415.57 > approval limit 250
+R0263,E029,2,486.56,2026-10-20,2026-10-21,2,45,medium,"duplicate_claim x2: duplicate of L01742 ('Bluecrest Airways' ~ 'Bluecrest Airways Inc', similarity 1.00)"
+R0513,E058,2,466.66,2026-11-06,2026-11-06,2,45,medium,split_transaction x2: 2 claims at 'InkWell Stationers' total 466.66 > approval limit 250
+R0351,E040,4,429.36,2026-01-13,2026-01-28,2,45,medium,split_transaction x2: 2 claims at 'DeskPoint Office' total 356.83 > approval limit 250
+R0592,E067,2,420.32,2026-03-13,2026-03-13,2,45,medium,split_transaction x2: 2 claims at 'InkWell Stationers' total 420.32 > approval limit 250
+R0453,E051,2,401.08,2026-09-29,2026-09-30,2,45,medium,split_transaction x2: 2 claims at 'Paperhaus Supplies' total 401.08 > approval limit 250
+R0421,E048,2,386.01,2026-06-24,2026-06-25,2,45,medium,split_transaction x2: 2 claims at 'Paperhaus Supplies' total 386.01 > approval limit 250
+R0408,E046,2,378.91,2026-10-02,2026-10-02,2,45,medium,split_transaction x2: 2 claims at 'DeskPoint Office' total 378.91 > approval limit 250
+R0013,E002,2,364.52,2026-03-09,2026-03-10,2,45,medium,split_transaction x2: 2 claims at 'DeskPoint Office' total 364.52 > approval limit 250
+R0148,E016,2,344.55,2026-10-08,2026-10-09,2,45,medium,split_transaction x2: 2 claims at 'InkWell Stationers' total 344.55 > approval limit 250
+R0250,E028,2,271.86,2026-03-10,2026-03-11,2,45,medium,split_transaction x2: 2 claims at 'DeskPoint Office' total 271.86 > approval limit 250
+R0294,E032,2,210.53,2026-11-06,2026-11-17,1,45,medium,"duplicate_claim x1: duplicate of L01966 ('Maple Court Hotel' ~ 'Maple Court Hotel Inc', similarity 1.00); benford_anomaly: employee's first-digit pattern deviates from org baseline"
+R0499,E057,2,145.65,2026-07-10,2026-07-29,2,45,medium,missing_receipt x1: 85.61 > 75.00 without receipt; on_leave x1: dated 2026-07-10 during leave 2026-07-04..2026-07-11
+R0688,E078,2,88.68,2026-06-16,2026-06-19,1,45,medium,"duplicate_claim x1: duplicate of L04817 ('Swiftline Taxi' ~ 'Swiftline Taxi #2', similarity 1.00); benford_anomaly: employee's first-digit pattern deviates from org baseline"
+R0047,E005,13,1342.09,2026-04-21,2026-04-23,3,42,medium,entertainment_over_cap x1: 140.41 per attendee > 120.00; hotel_over_cap x1: nightly rate 166.84 > cap 140.00 (tier3); mileage_overclaim x1: claimed 107.10 > 121 mi x 0.67 = 81.07
+R0158,E018,9,1124.38,2026-02-04,2026-02-05,3,42,medium,entertainment_over_cap x1: 171.69 per attendee > 120.00; hotel_over_cap x1: nightly rate 178.48 > cap 140.00 (tier3); mileage_overclaim x1: claimed 49.43 > 60 mi x 0.67 = 40.20
+R0265,E029,2,61.91,2026-11-17,2026-11-22,2,38,medium,"duplicate_claim x1: duplicate of L01760 ('Gridline Cabs' ~ 'GRIDLINE CABS', similarity 1.00); weekend_unjustified x1: Sunday without justification"
+R0636,E072,14,811.9,2026-04-08,2026-04-10,3,37,medium,entertainment_over_cap x1: 149.17 per attendee > 120.00; mileage_overclaim x1: claimed 113.16 > 130 mi x 0.67 = 87.10; missing_receipt x1: 178.29 > 75.00 without receipt
+R0221,E024,16,1749.96,2026-09-14,2026-09-16,2,35,medium,alcohol_not_allowed x1: alcohol without a client attendee; round_amount x1: suspiciously round amount 40.00; benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0455,E052,16,1671.45,2026-01-20,2026-01-23,3,35,medium,"approval_insufficient x1: needs manager, has 'none'; missing_receipt x1: 788.72 > 75.00 without receipt; round_amount x1: suspiciously round amount 50.00"
+R0452,E051,22,1525.31,2026-08-24,2026-08-28,3,35,medium,"approval_insufficient x1: needs manager, has 'none'; meal_over_per_diem x1: meals 103.55 on 2026-08-24 > per diem 70.00; round_amount x1: suspiciously round amount 30.00"
+R0216,E024,13,1389.99,2026-04-21,2026-04-23,1,35,medium,"approval_insufficient x1: needs manager, has 'none'; benford_anomaly: employee's first-digit pattern deviates from org baseline"
+R0422,E048,2,270.62,2026-07-16,2026-07-21,1,35,medium,on_leave x1: dated 2026-07-16 during leave 2026-07-12..2026-07-17
+R0239,E026,2,231.13,2026-09-02,2026-09-21,1,35,medium,on_leave x1: dated 2026-09-21 during leave 2026-09-20..2026-09-24
+R0171,E019,2,158.4,2026-06-08,2026-06-24,1,35,medium,on_leave x1: dated 2026-06-08 during leave 2026-05-31..2026-06-09
+R0368,E041,2,92.56,2026-08-04,2026-08-31,1,35,medium,on_leave x1: dated 2026-08-04 during leave 2026-07-30..2026-08-05
+R0352,E040,1,69.28,2026-02-18,2026-02-18,1,35,medium,on_leave x1: dated 2026-02-18 during leave 2026-02-13..2026-02-20
+R0539,E061,1,67.8,2026-05-21,2026-05-21,1,35,medium,on_leave x1: dated 2026-05-21 during leave 2026-05-14..2026-05-23
+R0129,E014,1,62.76,2026-08-31,2026-08-31,1,35,medium,on_leave x1: dated 2026-08-31 during leave 2026-08-29..2026-09-02
+R0630,E071,1,59.61,2026-04-21,2026-04-21,1,35,medium,on_leave x1: dated 2026-04-21 during leave 2026-04-18..2026-04-25
+R0240,E027,1,59.49,2026-01-08,2026-01-08,1,35,medium,on_leave x1: dated 2026-01-08 during leave 2026-01-07..2026-01-16
+R0372,E042,1,55.29,2026-04-15,2026-04-15,1,35,medium,on_leave x1: dated 2026-04-15 during leave 2026-04-14..2026-04-18
+R0032,E003,1,54.55,2026-08-10,2026-08-10,1,35,medium,on_leave x1: dated 2026-08-10 during leave 2026-08-09..2026-08-13
+R0394,E045,1,54.2,2026-06-10,2026-06-10,1,35,medium,on_leave x1: dated 2026-06-10 during leave 2026-06-09..2026-06-19
+R0554,E063,1,51.56,2026-02-24,2026-02-24,1,35,medium,on_leave x1: dated 2026-02-24 during leave 2026-02-18..2026-02-26
+R0348,E039,1,37.88,2026-04-06,2026-04-06,1,35,medium,on_leave x1: dated 2026-04-06 during leave 2026-04-02..2026-04-12
+R0457,E052,1,33.43,2026-04-01,2026-04-01,1,35,medium,on_leave x1: dated 2026-04-01 during leave 2026-03-27..2026-04-05
+R0599,E068,1,32.39,2026-01-27,2026-01-27,1,35,medium,on_leave x1: dated 2026-01-27 during leave 2026-01-25..2026-01-28
+R0376,E042,26,1817.04,2026-10-26,2026-10-31,3,30,medium,alcohol_not_allowed x1: alcohol without a client attendee; meal_over_per_diem x2: meals 90.22 on 2026-10-29 > per diem 55.00
+R0298,E033,14,1489.26,2026-04-15,2026-04-17,2,30,medium,alcohol_not_allowed x1: alcohol without a client attendee; hotel_over_cap x1: nightly rate 290.44 > cap 200.00 (tier2)
+R0437,E050,17,1472.65,2026-04-08,2026-04-10,2,30,medium,alcohol_not_allowed x1: alcohol without a client attendee; entertainment_over_cap x1: 141.48 per attendee > 120.00
+R0257,E029,21,1461.38,2026-05-12,2026-05-16,2,30,medium,"approval_insufficient x1: needs manager, has 'none'; entertainment_no_attendees x1: no attendees listed"
+R0591,E067,18,1452.98,2026-02-23,2026-02-26,3,30,medium,alcohol_not_allowed x1: alcohol without a client attendee; missing_receipt x1: 496.09 > 75.00 without receipt; round_amount x1: suspiciously round amount 40.00
+R0281,E032,16,1419.82,2026-01-05,2026-01-08,1,30,medium,hotel_over_cap x1: nightly rate 224.08 > cap 200.00 (tier2); benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0337,E037,14,1378.72,2026-11-10,2026-11-12,2,30,medium,alcohol_not_allowed x1: alcohol without a client attendee; hotel_over_cap x1: nightly rate 358.80 > cap 300.00 (tier1)
+R0374,E042,11,1276.37,2026-07-01,2026-07-02,2,30,medium,"approval_insufficient x1: needs manager, has 'none'; entertainment_no_attendees x1: no attendees listed"
+R0538,E061,13,1216.9,2026-05-05,2026-05-08,2,30,medium,alcohol_not_allowed x1: alcohol without a client attendee; hotel_over_cap x1: nightly rate 205.54 > cap 140.00 (tier3)
+R0245,E027,15,1168.18,2026-10-27,2026-10-29,2,30,medium,"approval_insufficient x1: needs manager, has 'none'; entertainment_no_attendees x1: no attendees listed"
+R0173,E019,9,1044.19,2026-08-11,2026-08-12,2,30,medium,"approval_insufficient x1: needs manager, has 'none'; entertainment_no_attendees x1: no attendees listed"
+R0626,E070,1,889.67,2026-10-19,2026-10-19,1,30,medium,"duplicate_claim x1: duplicate of L04334 ('Meridian Wings' ~ 'Meridian Wings #2', similarity 1.00)"
+R0556,E063,9,857.89,2026-06-01,2026-06-02,2,30,medium,"approval_insufficient x1: needs manager, has 'none'; meal_over_per_diem x1: meals 100.18 on 2026-06-02 > per diem 70.00"
+R0568,E064,1,759.95,2026-06-22,2026-06-22,1,30,medium,"duplicate_claim x1: duplicate of L03924 ('Skyward Air' ~ 'Skyward Air Inc', similarity 1.00)"
+R0254,E028,1,495.08,2026-11-10,2026-11-10,1,30,medium,"duplicate_claim x1: duplicate of L01680 ('Maple Court Hotel' ~ 'Maple Court Hotel #2', similarity 1.00)"
+R0679,E077,2,484.74,2026-09-15,2026-09-24,1,30,medium,"duplicate_claim x1: duplicate of L04762 ('Swiftline Taxi' ~ 'swiftline taxi.', similarity 1.00)"
+R0415,E047,2,423.17,2026-10-07,2026-10-28,1,30,medium,"duplicate_claim x1: duplicate of L02894 ('Maple Court Hotel' ~ 'Maple  Court  Hotel', similarity 1.00)"
+R0055,E006,2,397.58,2026-04-10,2026-04-21,1,30,medium,"duplicate_claim x1: duplicate of L00372 ('Lumen Suites' ~ 'Lumen  Suites', similarity 1.00)"
+R0405,E046,1,362.24,2026-04-15,2026-04-15,1,30,medium,"duplicate_claim x1: duplicate of L02795 ('Maple Court Hotel' ~ 'maple court hotel.', similarity 1.00)"
+R0069,E007,1,342.42,2026-05-26,2026-05-26,1,30,medium,"duplicate_claim x1: duplicate of L00440 ('Bluecrest Airways' ~ 'Bluecrest  Airways', similarity 1.00)"
+R0479,E054,1,267.59,2026-09-23,2026-09-23,1,30,medium,"duplicate_claim x1: duplicate of L03324 ('Granite Inn' ~ 'Granite  Inn', similarity 1.00)"
+R0577,E065,2,234.7,2026-07-13,2026-07-28,1,30,medium,"duplicate_claim x1: duplicate of L04011 ('Gridline Cabs' ~ 'GRIDLINE CABS', similarity 1.00)"
+R0469,E053,2,137.6,2026-11-05,2026-11-24,1,30,medium,"duplicate_claim x1: duplicate of L03282 ('MetroGlide Rides' ~ 'MetroGlide  Rides', similarity 1.00)"
+R0052,E006,2,60.45,2026-01-06,2026-01-08,1,30,medium,"duplicate_claim x1: duplicate of L00347 ('Swiftline Taxi' ~ 'SWIFTLINE TAXI', similarity 1.00)"
+R0412,E047,1,58.39,2026-07-07,2026-07-07,1,30,medium,"duplicate_claim x1: duplicate of L02850 ('Beacon Car Service' ~ 'Beacon Car Service Inc', similarity 1.00)"
+R0419,E048,1,50.51,2026-04-21,2026-04-21,1,30,medium,"duplicate_claim x1: duplicate of L02937 ('Gridline Cabs' ~ 'GRIDLINE CABS', similarity 1.00)"
+R0310,E034,1,46.37,2026-07-15,2026-07-15,1,30,medium,"duplicate_claim x1: duplicate of L02059 ('MetroGlide Rides' ~ 'METROGLIDE RIDES', similarity 1.00)"
+R0329,E036,1,46.22,2026-10-28,2026-10-28,1,30,medium,"duplicate_claim x1: duplicate of L02228 ('Swiftline Taxi' ~ 'Swiftline Taxi #2', similarity 1.00)"
+R0607,E069,1,41.54,2026-01-07,2026-01-07,1,30,medium,"duplicate_claim x1: duplicate of L04222 ('Gridline Cabs' ~ 'Gridline  Cabs', similarity 1.00)"
+R0426,E049,1,40.06,2026-01-27,2026-01-27,1,30,medium,"duplicate_claim x1: duplicate of L02978 ('Swiftline Taxi' ~ 'swiftline taxi.', similarity 1.00)"
+R0197,E022,1,33.47,2026-06-03,2026-06-03,1,30,medium,"duplicate_claim x1: duplicate of L01258 ('MetroGlide Rides' ~ 'METROGLIDE RIDES', similarity 1.00)"
+R0202,E022,1,25.5,2026-10-08,2026-10-08,1,30,medium,"duplicate_claim x1: duplicate of L01299 ('Gridline Cabs' ~ 'Gridline Cabs Inc', similarity 1.00)"
+R0010,E001,1,23.36,2026-10-07,2026-10-07,1,30,medium,"duplicate_claim x1: duplicate of L00047 ('Gridline Cabs' ~ 'gridline cabs.', similarity 1.00)"
+R0206,E023,1,21.51,2026-06-24,2026-06-24,1,30,medium,"duplicate_claim x1: duplicate of L01327 ('MetroGlide Rides' ~ 'METROGLIDE RIDES', similarity 1.00)"
+R0034,E003,1,18.09,2026-09-02,2026-09-02,1,30,medium,"duplicate_claim x1: duplicate of L00196 ('Swiftline Taxi' ~ 'Swiftline  Taxi', similarity 1.00)"
+R0041,E004,1,14.41,2026-09-04,2026-09-04,1,30,medium,"duplicate_claim x1: duplicate of L00235 ('Beacon Car Service' ~ 'Beacon Car Service #2', similarity 1.00)"
+R0576,E065,1,13.54,2026-05-04,2026-05-04,1,30,medium,"duplicate_claim x1: duplicate of L03973 ('Gridline Cabs' ~ 'GRIDLINE CABS', similarity 1.00)"
+R0184,E021,20,865.91,2026-01-05,2026-01-08,3,27,medium,meal_over_per_diem x1: meals 113.55 on 2026-01-05 > per diem 55.00; mileage_overclaim x1: claimed 165.57 > 182 mi x 0.67 = 121.94; round_amount x1: suspiciously round amount 30.00
+R0141,E016,11,461.53,2026-01-14,2026-01-15,2,27,medium,alcohol_not_allowed x1: alcohol without a client attendee; mileage_overclaim x1: claimed 214.67 > 268 mi x 0.67 = 179.56
+R0639,E072,23,2646.18,2026-05-18,2026-05-22,2,25,medium,entertainment_over_cap x1: 135.62 per attendee > 120.00; missing_receipt x1: 107.76 > 75.00 without receipt
+R0207,E023,24,2520.17,2026-07-06,2026-07-10,2,25,medium,entertainment_over_cap x1: 136.32 per attendee > 120.00; missing_receipt x1: 527.90 > 75.00 without receipt
+R0045,E005,21,2129.91,2026-01-27,2026-01-30,2,25,medium,entertainment_no_attendees x1: no attendees listed; hotel_over_cap x1: nightly rate 251.58 > cap 200.00 (tier2)
+R0478,E054,9,2097.56,2026-09-23,2026-09-24,2,25,medium,entertainment_over_cap x1: 162.58 per attendee > 120.00; missing_receipt x1: 582.97 > 75.00 without receipt
+R0019,E002,17,2092.38,2026-09-02,2026-09-04,2,25,medium,hotel_over_cap x1: nightly rate 298.12 > cap 200.00 (tier2); meal_over_per_diem x1: meals 87.18 on 2026-09-03 > per diem 70.00
+R0106,E012,12,1695.08,2026-06-03,2026-06-05,2,25,medium,entertainment_over_cap x1: 156.88 per attendee > 120.00; meal_over_per_diem x1: meals 101.62 on 2026-06-05 > per diem 70.00
+R0637,E072,10,1362.08,2026-04-28,2026-04-29,2,25,medium,alcohol_not_allowed x1: alcohol without a client attendee; meal_over_per_diem x1: meals 127.35 on 2026-04-29 > per diem 70.00
+R0177,E020,13,1271.64,2026-02-17,2026-02-19,2,25,medium,alcohol_not_allowed x1: alcohol without a client attendee; meal_over_per_diem x1: meals 99.83 on 2026-02-19 > per diem 70.00
+R0225,E025,11,1255.79,2026-02-02,2026-02-07,1,25,medium,meal_over_per_diem x1: meals 98.94 on 2026-02-07 > per diem 70.00; benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0286,E032,14,1226.08,2026-05-05,2026-05-07,1,25,medium,missing_receipt x1: 326.66 > 75.00 without receipt; benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0095,E011,12,1210.82,2026-03-11,2026-03-12,2,25,medium,entertainment_no_attendees x1: no attendees listed; hotel_over_cap x1: nightly rate 403.06 > cap 300.00 (tier1)
+R0458,E052,9,1173.63,2026-05-20,2026-05-21,3,25,medium,meal_over_per_diem x1: meals 128.28 on 2026-05-21 > per diem 70.00; missing_receipt x2: 720.98 > 75.00 without receipt
+R0387,E044,17,1068.71,2026-07-27,2026-07-30,2,25,medium,alcohol_not_allowed x1: alcohol without a client attendee; missing_receipt x1: 287.93 > 75.00 without receipt
+R0657,E075,16,930.51,2026-03-17,2026-03-21,2,25,medium,"approval_insufficient x1: needs manager, has 'none'; round_amount x1: suspiciously round amount 40.00"
+R0231,E025,16,890.49,2026-11-23,2026-11-26,1,25,medium,missing_receipt x1: 246.55 > 75.00 without receipt; benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0064,E007,9,773.8,2026-02-03,2026-02-04,2,25,medium,hotel_over_cap x1: nightly rate 203.14 > cap 140.00 (tier3); missing_receipt x1: 466.09 > 75.00 without receipt
+R0157,E017,11,719.33,2026-10-26,2026-10-27,2,25,medium,alcohol_not_allowed x1: alcohol without a client attendee; missing_receipt x1: 376.36 > 75.00 without receipt
+R0327,E036,11,603.74,2026-10-05,2026-10-06,2,25,medium,alcohol_not_allowed x1: alcohol without a client attendee; missing_receipt x1: 179.19 > 75.00 without receipt
+R0266,E030,13,530.17,2026-01-21,2026-01-23,2,25,medium,alcohol_not_allowed x1: alcohol without a client attendee; meal_over_per_diem x1: meals 75.85 on 2026-01-23 > per diem 55.00
+R0230,E025,2,242.42,2026-11-04,2026-11-21,1,23,low,weekend_unjustified x1: Saturday without justification; benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0282,E032,3,141.03,2026-02-14,2026-02-25,1,23,low,weekend_unjustified x1: Saturday without justification; benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0638,E072,19,817.2,2026-05-04,2026-05-08,2,22,low,mileage_overclaim x1: claimed 101.67 > 103 mi x 0.67 = 69.01; missing_receipt x1: 330.79 > 75.00 without receipt
+R0339,E038,11,779.31,2026-05-20,2026-05-22,2,22,low,meal_over_per_diem x1: meals 102.82 on 2026-05-20 > per diem 55.00; mileage_overclaim x1: claimed 244.82 > 288 mi x 0.67 = 192.96
+R0544,E062,12,453.84,2026-04-20,2026-04-22,2,22,low,meal_over_per_diem x1: meals 74.36 on 2026-04-22 > per diem 55.00; mileage_overclaim x1: claimed 131.45 > 150 mi x 0.67 = 100.50
+R0566,E064,21,1849.17,2026-04-27,2026-04-30,1,20,low,"approval_insufficient x1: needs manager, has 'none'"
+R0517,E059,11,1535.84,2026-04-01,2026-04-02,2,20,low,hotel_over_cap x1: nightly rate 396.08 > cap 300.00 (tier1); round_amount x1: suspiciously round amount 40.00
+R0635,E072,16,1476.43,2026-02-16,2026-02-19,1,20,low,"approval_insufficient x1: needs manager, has 'none'"
+R0092,E010,16,1436.52,2026-04-22,2026-04-24,1,20,low,"approval_insufficient x1: needs manager, has 'none'"
+R0524,E060,9,1427.1,2026-01-12,2026-01-13,2,20,low,hotel_over_cap x1: nightly rate 292.10 > cap 200.00 (tier2); round_amount x1: suspiciously round amount 40.00
+R0503,E058,15,1337.28,2026-02-17,2026-02-19,1,20,low,"approval_insufficient x1: needs manager, has 'none'"
+R0174,E019,10,1327.36,2026-10-21,2026-10-22,2,20,low,meal_over_per_diem x1: meals 115.18 on 2026-10-22 > per diem 70.00; missing_receipt x1: 122.21 > 75.00 without receipt
+R0085,E009,11,1316.26,2026-07-20,2026-07-21,1,20,low,"approval_insufficient x1: needs manager, has 'none'"
+R0435,E050,11,1160.86,2026-03-04,2026-03-05,1,20,low,"approval_insufficient x1: needs manager, has 'none'"
+R0527,E060,16,1116.9,2026-03-10,2026-03-13,1,20,low,"approval_insufficient x1: needs manager, has 'none'"
+R0072,E008,13,1112.73,2026-04-22,2026-04-24,1,20,low,"approval_insufficient x1: needs manager, has 'none'"
+R0495,E057,9,1042.89,2026-03-09,2026-03-10,2,20,low,entertainment_no_attendees x1: no attendees listed; meal_over_per_diem x1: meals 117.82 on 2026-03-10 > per diem 70.00
+R0145,E016,11,1036.7,2026-05-27,2026-05-29,1,20,low,"approval_insufficient x1: needs manager, has 'none'"
+R0570,E064,11,1032.64,2026-09-14,2026-09-16,1,20,low,"approval_insufficient x1: needs manager, has 'none'"
+R0696,E079,13,995.76,2026-01-21,2026-01-23,2,20,low,alcohol_not_allowed x1: alcohol without a client attendee; round_amount x1: suspiciously round amount 30.00
+R0669,E076,17,928.75,2026-06-08,2026-06-11,2,20,low,meal_over_per_diem x1: meals 118.60 on 2026-06-11 > per diem 70.00; missing_receipt x1: 344.33 > 75.00 without receipt
+R0190,E021,12,928.61,2026-08-10,2026-08-12,1,20,low,"approval_insufficient x1: needs manager, has 'none'"
+R0134,E015,9,842.14,2026-06-02,2026-06-03,1,20,low,"approval_insufficient x1: needs manager, has 'none'"
+R0275,E031,9,784.93,2026-04-14,2026-04-15,2,20,low,hotel_over_cap x1: nightly rate 420.35 > cap 300.00 (tier1); round_amount x1: suspiciously round amount 30.00
+R0017,E002,9,761.49,2026-07-29,2026-07-30,1,20,low,"approval_insufficient x1: needs manager, has 'none'"
+R0220,E024,3,507.49,2026-09-02,2026-09-10,1,20,low,round_amount x1: suspiciously round amount 200.00; benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0384,E044,2,479.74,2026-03-18,2026-03-23,1,20,low,"approval_insufficient x1: needs manager, has 'none'"
+R0518,E059,1,338.72,2026-04-28,2026-04-28,1,20,low,"approval_insufficient x1: needs manager, has 'none'"
+R0176,E020,1,310.94,2026-01-13,2026-01-13,1,20,low,"approval_insufficient x1: needs manager, has 'none'"
+R0312,E034,17,768.96,2026-08-25,2026-08-28,2,17,low,mileage_overclaim x1: claimed 84.57 > 83 mi x 0.67 = 55.61; round_amount x1: suspiciously round amount 50.00
+R0401,E046,11,626.44,2026-01-19,2026-01-20,2,17,low,mileage_overclaim x1: claimed 143.81 > 135 mi x 0.67 = 90.45; round_amount x1: suspiciously round amount 50.00
+R0560,E063,17,2301.42,2026-10-12,2026-10-15,1,15,low,entertainment_over_cap x1: 150.95 per attendee > 120.00
+R0413,E047,21,2162.54,2026-07-14,2026-07-17,1,15,low,entertainment_over_cap x1: 159.81 per attendee > 120.00
+R0420,E048,20,2138.82,2026-06-08,2026-06-12,1,15,low,alcohol_not_allowed x1: alcohol without a client attendee
+R0663,E075,21,2117.83,2026-10-13,2026-10-16,1,15,low,alcohol_not_allowed x1: alcohol without a client attendee
+R0226,E025,19,2052.62,2026-02-09,2026-02-13,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0277,E031,17,1903.19,2026-07-13,2026-07-17,1,15,low,hotel_over_cap x1: nightly rate 299.24 > cap 200.00 (tier2)
+R0606,E069,14,1832.36,2026-01-06,2026-01-08,1,15,low,hotel_over_cap x1: nightly rate 436.46 > cap 300.00 (tier1)
+R0685,E078,11,1830.92,2026-04-22,2026-04-25,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0117,E013,18,1769.38,2026-08-24,2026-08-28,1,15,low,hotel_over_cap x1: nightly rate 293.26 > cap 200.00 (tier2)
+R0627,E070,21,1738.77,2026-11-09,2026-11-13,1,15,low,hotel_over_cap x1: nightly rate 171.35 > cap 140.00 (tier3)
+R0444,E050,11,1636.51,2026-11-25,2026-11-27,1,15,low,hotel_over_cap x1: nightly rate 280.52 > cap 200.00 (tier2)
+R0003,E001,12,1590.6,2026-03-11,2026-03-13,1,15,low,hotel_over_cap x1: nightly rate 294.31 > cap 200.00 (tier2)
+R0563,E064,10,1542.43,2026-01-07,2026-01-08,1,15,low,entertainment_over_cap x1: 162.53 per attendee > 120.00
+R0399,E046,19,1542.21,2026-01-05,2026-01-08,1,15,low,alcohol_not_allowed x1: alcohol without a client attendee
+R0068,E007,16,1506.63,2026-05-26,2026-05-29,1,15,low,hotel_over_cap x1: nightly rate 281.86 > cap 200.00 (tier2)
+R0390,E044,17,1494.81,2026-10-28,2026-10-30,2,15,low,meal_over_per_diem x2: meals 116.74 on 2026-10-28 > per diem 70.00
+R0692,E078,14,1483.28,2026-10-13,2026-10-16,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0647,E073,18,1467.12,2026-08-31,2026-09-03,1,15,low,hotel_over_cap x1: nightly rate 187.69 > cap 140.00 (tier3)
+R0121,E014,18,1406.03,2026-02-25,2026-02-28,1,15,low,alcohol_not_allowed x1: alcohol without a client attendee
+R0048,E005,9,1393.58,2026-07-07,2026-07-11,1,15,low,hotel_over_cap x1: nightly rate 208.05 > cap 140.00 (tier3)
+R0024,E003,18,1366.11,2026-01-20,2026-01-23,1,15,low,alcohol_not_allowed x1: alcohol without a client attendee
+R0138,E015,8,1339.62,2026-09-08,2026-09-09,1,15,low,hotel_over_cap x1: nightly rate 390.80 > cap 300.00 (tier1)
+R0694,E078,15,1293.02,2026-11-04,2026-11-07,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0460,E052,11,1260.62,2026-08-18,2026-08-19,1,15,low,entertainment_over_cap x1: 137.86 per attendee > 120.00
+R0243,E027,10,1251.97,2026-09-22,2026-09-23,1,15,low,hotel_over_cap x1: nightly rate 295.09 > cap 200.00 (tier2)
+R0283,E032,18,1221.58,2026-03-03,2026-03-06,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0463,E053,8,1173.15,2026-01-21,2026-01-22,1,15,low,hotel_over_cap x1: nightly rate 241.04 > cap 200.00 (tier2)
+R0303,E033,10,1147.58,2026-10-20,2026-10-21,1,15,low,hotel_over_cap x1: nightly rate 273.64 > cap 200.00 (tier2)
+R0110,E012,16,1142.84,2026-11-11,2026-11-13,1,15,low,alcohol_not_allowed x1: alcohol without a client attendee
+R0234,E026,14,1110.15,2026-03-04,2026-03-06,1,15,low,entertainment_over_cap x1: 149.04 per attendee > 120.00
+R0228,E025,15,1058.85,2026-04-21,2026-04-23,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0448,E051,22,1008.12,2026-03-18,2026-03-21,1,15,low,alcohol_not_allowed x1: alcohol without a client attendee
+R0009,E001,16,989.25,2026-10-06,2026-10-09,1,15,low,alcohol_not_allowed x1: alcohol without a client attendee
+R0289,E032,9,961.73,2026-07-20,2026-07-21,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0238,E026,13,945.03,2026-07-14,2026-07-17,1,15,low,hotel_over_cap x1: nightly rate 188.83 > cap 140.00 (tier3)
+R0355,E040,21,931.69,2026-03-30,2026-04-04,1,15,low,alcohol_not_allowed x1: alcohol without a client attendee
+R0198,E022,10,899.98,2026-06-22,2026-06-23,2,15,low,missing_receipt x1: 185.25 > 75.00 without receipt; round_amount x1: suspiciously round amount 30.00
+R0687,E078,12,864.87,2026-06-15,2026-06-17,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0406,E046,8,838.68,2026-06-24,2026-06-25,1,15,low,entertainment_over_cap x1: 169.09 per attendee > 120.00
+R0526,E060,8,835.13,2026-03-04,2026-03-05,2,15,low,missing_receipt x1: 531.90 > 75.00 without receipt; round_amount x1: suspiciously round amount 40.00
+R0162,E018,9,789.57,2026-06-22,2026-06-23,1,15,low,hotel_over_cap x1: nightly rate 254.48 > cap 200.00 (tier2)
+R0632,E071,10,717.82,2026-07-13,2026-07-14,1,15,low,hotel_over_cap x1: nightly rate 340.67 > cap 300.00 (tier1)
+R0223,E024,9,562.14,2026-11-24,2026-11-25,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0295,E032,7,484.52,2026-11-17,2026-11-18,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0689,E078,2,458.16,2026-07-06,2026-07-28,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0686,E078,3,434.28,2026-05-01,2026-05-18,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0287,E032,2,276.55,2026-05-11,2026-05-18,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0288,E032,4,268.77,2026-06-05,2026-06-23,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0212,E024,3,219.59,2026-01-08,2026-01-23,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0218,E024,2,215.29,2026-07-10,2026-07-22,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0285,E032,4,214.34,2026-04-07,2026-04-23,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0684,E078,3,208.53,2026-04-06,2026-04-24,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0682,E078,3,205.12,2026-02-03,2026-02-17,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0219,E024,3,202.14,2026-08-17,2026-08-21,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0214,E024,4,200.29,2026-03-04,2026-03-10,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0690,E078,3,197.49,2026-08-03,2026-08-24,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0222,E024,3,193.93,2026-10-21,2026-10-30,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0215,E024,3,164.49,2026-04-08,2026-04-23,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0291,E032,2,140.47,2026-08-26,2026-08-28,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0691,E078,2,137.01,2026-09-07,2026-09-28,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0290,E032,2,135.16,2026-07-23,2026-07-24,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0695,E078,2,133.99,2026-11-06,2026-11-09,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0213,E024,2,127.94,2026-02-12,2026-02-19,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0683,E078,2,84.96,2026-03-11,2026-03-13,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0693,E078,1,72.97,2026-10-15,2026-10-15,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0284,E032,1,62.71,2026-03-30,2026-03-30,0,15,low,benford_anomaly: employee's first-digit pattern deviates from org baseline
+R0333,E037,20,945.9,2026-07-13,2026-07-17,1,12,low,mileage_overclaim x1: claimed 137.16 > 133 mi x 0.67 = 89.11
+R0369,E041,20,868.43,2026-11-09,2026-11-12,1,12,low,mileage_overclaim x1: claimed 91.98 > 106 mi x 0.67 = 71.02
+R0246,E027,13,743.27,2026-11-25,2026-11-27,1,12,low,mileage_overclaim x1: claimed 254.60 > 281 mi x 0.67 = 188.27
+R0209,E023,16,613.75,2026-07-29,2026-07-31,1,12,low,mileage_overclaim x1: claimed 48.02 > 46 mi x 0.67 = 30.82
+R0414,E047,11,606.54,2026-08-05,2026-08-07,1,12,low,mileage_overclaim x1: claimed 233.78 > 255 mi x 0.67 = 170.85
+R0676,E077,13,574.87,2026-06-24,2026-06-26,1,12,low,mileage_overclaim x1: claimed 91.44 > 91 mi x 0.67 = 60.97
+R0151,E017,11,520.21,2026-04-07,2026-04-08,1,12,low,mileage_overclaim x1: claimed 150.17 > 175 mi x 0.67 = 117.25
+R0488,E055,11,497.39,2026-10-21,2026-10-23,1,12,low,mileage_overclaim x1: claimed 116.10 > 133 mi x 0.67 = 89.11
+R0425,E049,11,350.29,2026-01-27,2026-01-28,1,12,low,mileage_overclaim x1: claimed 43.23 > 41 mi x 0.67 = 27.47
+R0320,E035,9,327.54,2026-10-20,2026-10-21,1,12,low,mileage_overclaim x1: claimed 38.93 > 50 mi x 0.67 = 33.50
+R0358,E040,20,1939.4,2026-05-11,2026-05-15,1,10,low,meal_over_per_diem x1: meals 112.82 on 2026-05-11 > per diem 90.00
+R0678,E077,14,1759.73,2026-09-14,2026-09-17,1,10,low,meal_over_per_diem x1: meals 107.59 on 2026-09-17 > per diem 90.00
+R0483,E055,15,1646.36,2026-05-12,2026-05-15,1,10,low,meal_over_per_diem x1: meals 101.78 on 2026-05-13 > per diem 70.00
+R0051,E006,18,1642.39,2026-01-06,2026-01-09,1,10,low,meal_over_per_diem x1: meals 116.37 on 2026-01-09 > per diem 90.00
+R0066,E007,17,1627.68,2026-03-17,2026-03-21,1,10,low,meal_over_per_diem x1: meals 99.14 on 2026-03-20 > per diem 70.00
+R0490,E056,11,1498.12,2026-02-04,2026-02-06,1,10,low,meal_over_per_diem x1: meals 100.41 on 2026-02-06 > per diem 90.00
+R0314,E035,18,1465.98,2026-03-02,2026-03-06,1,10,low,meal_over_per_diem x1: meals 118.78 on 2026-03-04 > per diem 70.00
+R0195,E022,13,1445.88,2026-05-27,2026-05-29,1,10,low,entertainment_no_attendees x1: no attendees listed
+R0345,E039,12,1408.6,2026-03-02,2026-03-05,1,10,low,meal_over_per_diem x1: meals 104.25 on 2026-03-03 > per diem 70.00
+R0428,E049,21,1393.57,2026-03-09,2026-03-13,1,10,low,missing_receipt x1: 496.31 > 75.00 without receipt
+R0532,E060,16,1377.86,2026-08-12,2026-08-15,1,10,low,meal_over_per_diem x1: meals 124.74 on 2026-08-14 > per diem 90.00
+R0309,E034,10,1342.73,2026-07-14,2026-07-15,1,10,low,entertainment_no_attendees x1: no attendees listed
+R0116,E013,18,1330.8,2026-08-04,2026-08-07,1,10,low,meal_over_per_diem x1: meals 131.56 on 2026-08-05 > per diem 90.00
+R0506,E058,21,1324.01,2026-03-09,2026-03-13,1,10,low,meal_over_per_diem x1: meals 114.77 on 2026-03-10 > per diem 55.00
+R0256,E029,15,1278.87,2026-03-09,2026-03-12,1,10,low,missing_receipt x1: 144.58 > 75.00 without receipt
+R0104,E012,9,1215.82,2026-04-01,2026-04-02,1,10,low,missing_receipt x1: 173.90 > 75.00 without receipt
+R0354,E040,9,1198.72,2026-03-18,2026-03-20,1,10,low,missing_receipt x1: 282.55 > 75.00 without receipt
+R0233,E026,11,1189.69,2026-02-24,2026-02-26,1,10,low,missing_receipt x1: 256.37 > 75.00 without receipt
+R0042,E004,11,1187.51,2026-10-28,2026-10-30,1,10,low,meal_over_per_diem x1: meals 90.06 on 2026-10-30 > per diem 55.00
+R0497,E057,17,1147.68,2026-05-19,2026-05-23,1,10,low,missing_receipt x1: 512.56 > 75.00 without receipt
+R0595,E067,10,1121.46,2026-07-21,2026-07-22,1,10,low,missing_receipt x1: 184.32 > 75.00 without receipt
+R0520,E059,11,1086.37,2026-07-27,2026-08-01,1,10,low,meal_over_per_diem x1: meals 108.87 on 2026-07-28 > per diem 90.00
+R0608,E069,12,1065.7,2026-02-04,2026-02-05,1,10,low,missing_receipt x1: 255.56 > 75.00 without receipt
+R0012,E001,10,1018.51,2026-11-11,2026-11-13,1,10,low,missing_receipt x1: 242.64 > 75.00 without receipt
+R0480,E055,9,1016.82,2026-02-11,2026-02-12,1,10,low,missing_receipt x1: 95.21 > 75.00 without receipt
+R0297,E033,10,1014.38,2026-01-21,2026-01-22,1,10,low,meal_over_per_diem x1: meals 120.30 on 2026-01-21 > per diem 70.00
+R0060,E006,9,955.49,2026-08-10,2026-08-11,1,10,low,meal_over_per_diem x1: meals 80.27 on 2026-08-11 > per diem 70.00
+R0442,E050,9,902.51,2026-10-13,2026-10-14,1,10,low,missing_receipt x1: 170.24 > 75.00 without receipt
+R0516,E059,11,884.57,2026-03-25,2026-03-27,1,10,low,meal_over_per_diem x1: meals 129.81 on 2026-03-26 > per diem 90.00
+R0464,E053,19,880.94,2026-03-09,2026-03-13,1,10,low,meal_over_per_diem x1: meals 97.76 on 2026-03-09 > per diem 55.00
+R0315,E035,13,877.89,2026-03-18,2026-03-20,1,10,low,meal_over_per_diem x1: meals 89.10 on 2026-03-18 > per diem 55.00
+R0668,E076,17,870.63,2026-05-13,2026-05-15,1,10,low,entertainment_no_attendees x1: no attendees listed
+R0600,E068,9,849.49,2026-03-17,2026-03-18,1,10,low,missing_receipt x1: 169.50 > 75.00 without receipt
+R0135,E015,9,819.32,2026-06-29,2026-06-30,1,10,low,meal_over_per_diem x1: meals 127.63 on 2026-06-29 > per diem 70.00
+R0054,E006,15,784.72,2026-03-24,2026-03-27,1,10,low,meal_over_per_diem x1: meals 92.02 on 2026-03-27 > per diem 55.00
+R0100,E011,13,766.36,2026-09-23,2026-09-25,1,10,low,meal_over_per_diem x1: meals 86.00 on 2026-09-25 > per diem 55.00
+R0035,E004,1,764.6,2026-02-17,2026-02-17,1,10,low,missing_receipt x1: 764.60 > 75.00 without receipt
+R0586,E066,13,720.36,2026-07-20,2026-07-22,1,10,low,missing_receipt x1: 227.82 > 75.00 without receipt
+R0022,E002,1,705.18,2026-11-11,2026-11-11,1,10,low,missing_receipt x1: 705.18 > 75.00 without receipt
+R0596,E067,14,522.23,2026-08-04,2026-08-06,1,10,low,missing_receipt x1: 247.01 > 75.00 without receipt
+R0073,E008,1,308.27,2026-04-22,2026-04-22,1,10,low,missing_receipt x1: 308.27 > 75.00 without receipt
+R0118,E013,1,158.89,2026-11-25,2026-11-25,1,10,low,missing_receipt x1: 158.89 > 75.00 without receipt
+R0461,E052,1,144.98,2026-10-29,2026-10-29,1,10,low,missing_receipt x1: 144.98 > 75.00 without receipt
+R0473,E054,1,82.65,2026-03-09,2026-03-09,1,10,low,missing_receipt x1: 82.65 > 75.00 without receipt
+R0454,E052,2,750.55,2026-01-17,2026-01-21,1,8,low,weekend_unjustified x1: Saturday without justification
+R0371,E042,2,744.75,2026-02-08,2026-02-20,1,8,low,weekend_unjustified x1: Sunday without justification
+R0020,E002,2,262.42,2026-09-10,2026-09-13,1,8,low,weekend_unjustified x1: Sunday without justification
+R0252,E028,2,224.85,2026-09-12,2026-09-28,1,8,low,weekend_unjustified x1: Saturday without justification
+R0299,E033,2,221.96,2026-06-11,2026-06-20,1,8,low,weekend_unjustified x1: Saturday without justification
+R0598,E067,2,207.97,2026-11-06,2026-11-07,1,8,low,weekend_unjustified x1: Saturday without justification
+R0015,E002,2,157.68,2026-06-05,2026-06-21,1,8,low,weekend_unjustified x1: Sunday without justification
+R0706,E080,2,102.33,2026-05-11,2026-05-30,1,8,low,weekend_unjustified x1: Saturday without justification
+R0356,E040,2,95.07,2026-04-10,2026-04-18,1,8,low,weekend_unjustified x1: Saturday without justification
+R0485,E055,2,56.49,2026-08-08,2026-08-24,1,8,low,weekend_unjustified x1: Saturday without justification
+R0211,E023,1,52.76,2026-11-15,2026-11-15,1,8,low,weekend_unjustified x1: Sunday without justification
+R0062,E006,1,51.56,2026-11-07,2026-11-07,1,8,low,weekend_unjustified x1: Saturday without justification
+R0509,E058,1,49.71,2026-05-02,2026-05-02,1,8,low,weekend_unjustified x1: Saturday without justification
+R0584,E066,1,49.64,2026-06-07,2026-06-07,1,8,low,weekend_unjustified x1: Sunday without justification
+R0504,E058,1,49.52,2026-02-28,2026-02-28,1,8,low,weekend_unjustified x1: Saturday without justification
+R0126,E014,1,44.25,2026-06-20,2026-06-20,1,8,low,weekend_unjustified x1: Saturday without justification
+R0168,E019,1,44.17,2026-02-22,2026-02-22,1,8,low,weekend_unjustified x1: Sunday without justification
+R0530,E060,1,43.26,2026-07-12,2026-07-12,1,8,low,weekend_unjustified x1: Sunday without justification
+R0558,E063,1,34.22,2026-07-19,2026-07-19,1,8,low,weekend_unjustified x1: Sunday without justification
+R0523,E059,1,30.2,2026-11-08,2026-11-08,1,8,low,weekend_unjustified x1: Sunday without justification
+R0098,E011,1,25.78,2026-07-12,2026-07-12,1,8,low,weekend_unjustified x1: Sunday without justification
+R0531,E060,1,25.61,2026-08-02,2026-08-02,1,8,low,weekend_unjustified x1: Sunday without justification
+R0505,E058,1,21.86,2026-03-07,2026-03-07,1,8,low,weekend_unjustified x1: Saturday without justification
+R0031,E003,1,21.83,2026-07-12,2026-07-12,1,8,low,weekend_unjustified x1: Sunday without justification
+R0382,E043,1,20.73,2026-07-11,2026-07-11,1,8,low,weekend_unjustified x1: Saturday without justification
+R0628,E070,1,14.49,2026-11-14,2026-11-14,1,8,low,weekend_unjustified x1: Saturday without justification
+R0076,E008,21,2258.44,2026-07-27,2026-07-31,1,5,low,round_amount x1: suspiciously round amount 30.00
+R0165,E018,15,1792.37,2026-08-25,2026-08-28,1,5,low,round_amount x1: suspiciously round amount 30.00
+R0322,E036,14,1733.91,2026-04-01,2026-04-03,1,5,low,round_amount x1: suspiciously round amount 50.00
+R0089,E010,15,1641.41,2026-03-10,2026-03-13,1,5,low,round_amount x1: suspiciously round amount 40.00
+R0326,E036,12,1600.84,2026-08-18,2026-08-20,1,5,low,round_amount x1: suspiciously round amount 50.00
+R0389,E044,11,1514.61,2026-08-31,2026-09-02,1,5,low,round_amount x1: suspiciously round amount 30.00
+R0180,E020,18,1308.0,2026-08-25,2026-08-28,1,5,low,round_amount x1: suspiciously round amount 50.00
+R0030,E003,8,1210.84,2026-07-07,2026-07-08,1,5,low,round_amount x1: suspiciously round amount 30.00
+R0514,E059,13,1137.09,2026-01-12,2026-01-14,1,5,low,round_amount x1: suspiciously round amount 50.00
+R0302,E033,12,997.67,2026-09-21,2026-09-23,1,5,low,round_amount x1: suspiciously round amount 30.00
+R0346,E039,16,892.91,2026-03-10,2026-03-13,1,5,low,round_amount x1: suspiciously round amount 40.00
+R0545,E062,13,826.46,2026-05-05,2026-05-07,1,5,low,round_amount x1: suspiciously round amount 50.00
+R0373,E042,12,825.35,2026-06-02,2026-06-04,1,5,low,round_amount x1: suspiciously round amount 30.00
+R0366,E041,16,717.47,2026-04-22,2026-04-24,1,5,low,round_amount x1: suspiciously round amount 40.00
+R0379,E043,3,489.05,2026-02-17,2026-02-26,1,5,low,round_amount x1: suspiciously round amount 20.00
+R0300,E033,2,253.44,2026-07-09,2026-07-14,1,5,low,round_amount x1: suspiciously round amount 20.00
+R0321,E036,3,250.05,2026-03-18,2026-03-31,1,5,low,round_amount x1: suspiciously round amount 40.00
+R0403,E046,1,220.0,2026-03-25,2026-03-25,1,5,low,round_amount x1: suspiciously round amount 220.00
+R0642,E072,2,142.54,2026-08-03,2026-08-24,1,5,low,round_amount x1: suspiciously round amount 30.00
+R0080,E009,1,40.0,2026-03-02,2026-03-02,1,5,low,round_amount x1: suspiciously round amount 40.00
+R0125,E014,1,40.0,2026-05-13,2026-05-13,1,5,low,round_amount x1: suspiciously round amount 40.00
+R0187,E021,1,40.0,2026-02-26,2026-02-26,1,5,low,round_amount x1: suspiciously round amount 40.00
+R0258,E029,1,40.0,2026-05-13,2026-05-13,1,5,low,round_amount x1: suspiciously round amount 40.00
+R0323,E036,1,40.0,2026-04-01,2026-04-01,1,5,low,round_amount x1: suspiciously round amount 40.00
+R0500,E057,1,40.0,2026-08-06,2026-08-06,1,5,low,round_amount x1: suspiciously round amount 40.00
+R0548,E062,1,40.0,2026-07-06,2026-07-06,1,5,low,round_amount x1: suspiciously round amount 40.00
+R0304,E033,1,30.0,2026-10-22,2026-10-22,1,5,low,round_amount x1: suspiciously round amount 30.00
+R0360,E040,1,30.0,2026-06-29,2026-06-29,1,5,low,round_amount x1: suspiciously round amount 30.00
+R0388,E044,1,30.0,2026-08-27,2026-08-27,1,5,low,round_amount x1: suspiciously round amount 30.00
+R0086,E009,1,20.0,2026-08-10,2026-08-10,1,5,low,round_amount x1: suspiciously round amount 20.00
+R0161,E018,1,20.0,2026-05-29,2026-05-29,1,5,low,round_amount x1: suspiciously round amount 20.00
+R0324,E036,1,20.0,2026-05-29,2026-05-29,1,5,low,round_amount x1: suspiciously round amount 20.00
+R0462,E053,1,20.0,2026-01-20,2026-01-20,1,5,low,round_amount x1: suspiciously round amount 20.00
+R0601,E068,1,20.0,2026-04-09,2026-04-09,1,5,low,round_amount x1: suspiciously round amount 20.00
+R0656,E074,1,20.0,2026-11-02,2026-11-02,1,5,low,round_amount x1: suspiciously round amount 20.00
+R0325,E036,23,2403.67,2026-07-27,2026-07-31,0,0,low,
+R0575,E065,21,2341.83,2026-05-04,2026-05-08,0,0,low,
+R0050,E005,22,2326.16,2026-11-23,2026-11-27,0,0,low,
+R0590,E066,16,2210.28,2026-11-03,2026-11-06,0,0,low,
+R0471,E053,21,2166.04,2026-11-23,2026-11-26,0,0,low,
+R0508,E058,21,2129.76,2026-04-13,2026-04-17,0,0,low,
+R0625,E070,17,2121.52,2026-10-19,2026-10-22,0,0,low,
+R0417,E048,22,2093.74,2026-04-07,2026-04-11,0,0,low,
+R0268,E030,21,2069.83,2026-08-10,2026-08-14,0,0,low,
+R0587,E066,15,1913.79,2026-09-28,2026-09-30,0,0,low,
+R0701,E079,19,1861.61,2026-05-04,2026-05-07,0,0,low,
+R0409,E047,15,1825.38,2026-02-10,2026-02-14,0,0,low,
+R0357,E040,15,1821.68,2026-04-22,2026-04-24,0,0,low,
+R0021,E002,16,1781.91,2026-10-06,2026-10-09,0,0,low,
+R0005,E001,19,1757.45,2026-05-04,2026-05-07,0,0,low,
+R0317,E035,19,1748.06,2026-05-26,2026-05-29,0,0,low,
+R0667,E076,17,1729.32,2026-03-30,2026-04-02,0,0,low,
+R0237,E026,19,1698.29,2026-06-09,2026-06-12,0,0,low,
+R0328,E036,14,1630.7,2026-10-26,2026-10-29,0,0,low,
+R0565,E064,18,1609.39,2026-02-24,2026-02-27,0,0,low,
+R0251,E028,16,1598.23,2026-03-24,2026-03-27,0,0,low,
+R0567,E064,15,1578.66,2026-06-22,2026-06-25,0,0,low,
+R0033,E003,12,1571.38,2026-09-02,2026-09-04,0,0,low,
+R0152,E017,16,1565.76,2026-05-05,2026-05-08,0,0,low,
+R0344,E038,21,1563.52,2026-11-09,2026-11-13,0,0,low,
+R0274,E031,14,1559.46,2026-01-13,2026-01-16,0,0,low,
+R0377,E042,3,1537.04,2026-11-10,2026-11-17,0,0,low,
+R0040,E004,17,1534.75,2026-09-01,2026-09-04,0,0,low,
+R0043,E004,17,1531.75,2026-11-02,2026-11-05,0,0,low,
+R0653,E074,14,1517.35,2026-08-25,2026-08-28,0,0,low,
+R0465,E053,19,1511.73,2026-03-18,2026-03-21,0,0,low,
+R0391,E044,15,1502.95,2026-11-11,2026-11-14,0,0,low,
+R0489,E056,13,1501.01,2026-01-12,2026-01-14,0,0,low,
+R0196,E022,14,1498.33,2026-06-02,2026-06-04,0,0,low,
+R0620,E070,12,1495.45,2026-04-08,2026-04-10,0,0,low,
+R0579,E065,14,1486.31,2026-07-28,2026-07-30,0,0,low,
+R0585,E066,12,1479.52,2026-07-01,2026-07-03,0,0,low,
+R0146,E016,14,1478.82,2026-06-03,2026-06-05,0,0,low,
+R0496,E057,14,1456.63,2026-04-21,2026-04-25,0,0,low,
+R0027,E003,16,1445.25,2026-04-13,2026-04-18,0,0,low,
+R0338,E038,12,1440.03,2026-02-02,2026-02-04,0,0,low,
+R0253,E028,18,1434.59,2026-11-10,2026-11-13,0,0,low,
+R0704,E080,13,1424.8,2026-03-11,2026-03-13,0,0,low,
+R0633,E071,13,1420.2,2026-07-15,2026-07-17,0,0,low,
+R0091,E010,14,1393.32,2026-04-07,2026-04-10,0,0,low,
+R0440,E050,16,1388.78,2026-07-28,2026-07-30,0,0,low,
+R0708,E080,10,1376.64,2026-06-08,2026-06-09,0,0,low,
+R0481,E055,12,1369.76,2026-03-03,2026-03-05,0,0,low,
+R0491,E056,12,1365.65,2026-05-06,2026-05-08,0,0,low,
+R0614,E069,18,1365.14,2026-07-20,2026-07-24,0,0,low,
+R0381,E043,12,1360.01,2026-07-08,2026-07-10,0,0,low,
+R0200,E022,18,1348.62,2026-09-21,2026-09-25,0,0,low,
+R0655,E074,11,1336.28,2026-09-15,2026-09-16,0,0,low,
+R0602,E068,21,1333.15,2026-05-25,2026-05-28,0,0,low,
+R0081,E009,10,1329.53,2026-04-01,2026-04-02,0,0,low,
+R0102,E011,12,1329.51,2026-10-28,2026-10-31,0,0,low,
+R0673,E077,10,1312.59,2026-03-18,2026-03-19,0,0,low,
+R0470,E053,11,1302.32,2026-11-10,2026-11-12,0,0,low,
+R0264,E029,14,1288.24,2026-11-17,2026-11-19,0,0,low,
+R0090,E010,14,1272.89,2026-03-24,2026-03-26,0,0,low,
+R0147,E016,15,1272.18,2026-07-22,2026-07-25,0,0,low,
+R0205,E023,14,1265.62,2026-06-23,2026-06-25,0,0,low,
+R0301,E033,13,1265.31,2026-08-03,2026-08-05,0,0,low,
+R0593,E067,13,1255.61,2026-03-31,2026-04-02,0,0,low,
+R0108,E012,15,1251.89,2026-09-28,2026-10-01,0,0,low,
+R0629,E071,12,1251.11,2026-02-04,2026-02-05,0,0,low,
+R0331,E037,10,1245.28,2026-01-19,2026-01-20,0,0,low,
+R0418,E048,14,1239.71,2026-04-20,2026-04-22,0,0,low,
+R0541,E061,9,1221.31,2026-11-23,2026-11-24,0,0,low,
+R0522,E059,9,1217.72,2026-09-23,2026-09-24,0,0,low,
+R0680,E077,16,1216.51,2026-11-10,2026-11-13,0,0,low,
+R0330,E037,9,1207.52,2026-01-07,2026-01-09,0,0,low,
+R0510,E058,12,1202.49,2026-08-05,2026-08-06,0,0,low,
+R0404,E046,12,1201.19,2026-04-15,2026-04-17,0,0,low,
+R0276,E031,13,1200.72,2026-06-22,2026-06-25,0,0,low,
+R0477,E054,12,1196.76,2026-08-26,2026-08-27,0,0,low,
+R0169,E019,11,1185.79,2026-04-15,2026-04-16,0,0,low,
+R0210,E023,11,1183.65,2026-10-28,2026-10-30,0,0,low,
+R0115,E013,13,1154.32,2026-07-07,2026-07-09,0,0,low,
+R0474,E054,14,1149.18,2026-04-21,2026-04-25,0,0,low,
+R0347,E039,9,1148.07,2026-03-18,2026-03-19,0,0,low,
+R0386,E044,15,1146.39,2026-07-13,2026-07-16,0,0,low,
+R0699,E079,9,1145.92,2026-03-31,2026-04-01,0,0,low,
+R0056,E006,14,1134.98,2026-04-21,2026-04-24,0,0,low,
+R0557,E063,11,1134.86,2026-06-10,2026-06-11,0,0,low,
+R0407,E046,12,1133.49,2026-08-24,2026-08-27,0,0,low,
+R0561,E063,10,1128.98,2026-10-21,2026-10-23,0,0,low,
+R0649,E073,11,1126.29,2026-11-02,2026-11-04,0,0,low,
+R0624,E070,18,1125.9,2026-09-08,2026-09-11,0,0,low,
+R0589,E066,13,1124.53,2026-10-20,2026-10-22,0,0,low,
+R0235,E026,8,1122.49,2026-05-18,2026-05-19,0,0,low,
+R0603,E068,15,1122.47,2026-06-16,2026-06-19,0,0,low,
+R0512,E058,9,1119.28,2026-10-19,2026-10-20,0,0,low,
+R0083,E009,8,1118.02,2026-04-20,2026-04-21,0,0,low,
+R0411,E047,14,1099.69,2026-07-07,2026-07-10,0,0,low,
+R0378,E043,16,1097.94,2026-01-05,2026-01-08,0,0,low,
+R0036,E004,10,1087.28,2026-03-25,2026-03-26,0,0,low,
+R0535,E061,11,1071.47,2026-01-28,2026-01-30,0,0,low,
+R0185,E021,18,1066.38,2026-01-27,2026-01-30,0,0,low,
+R0551,E062,11,1061.5,2026-09-21,2026-09-22,0,0,low,
+R0396,E045,13,1055.18,2026-07-22,2026-07-24,0,0,low,
+R0395,E045,11,1012.4,2026-06-30,2026-07-02,0,0,low,
+R0114,E013,12,1009.57,2026-06-29,2026-07-01,0,0,low,
+R0433,E049,12,1006.13,2026-11-03,2026-11-05,0,0,low,
+R0232,E026,2,1001.88,2026-02-02,2026-02-17,0,0,low,
+R0416,E047,14,1000.64,2026-10-28,2026-10-30,0,0,low,
+R0269,E030,9,994.57,2026-08-18,2026-08-19,0,0,low,
+R0103,E012,15,993.41,2026-03-17,2026-03-19,0,0,low,
+R0244,E027,12,985.82,2026-10-06,2026-10-08,0,0,low,
+R0071,E008,15,977.57,2026-03-18,2026-03-20,0,0,low,
+R0659,E075,12,974.65,2026-05-20,2026-05-22,0,0,low,
+R0172,E019,10,971.91,2026-08-04,2026-08-05,0,0,low,
+R0308,E034,11,969.04,2026-06-22,2026-06-23,0,0,low,
+R0262,E029,11,945.7,2026-10-20,2026-10-22,0,0,low,
+R0674,E077,13,931.2,2026-05-04,2026-05-06,0,0,low,
+R0248,E028,9,907.46,2026-01-14,2026-01-15,0,0,low,
+R0707,E080,13,902.8,2026-06-03,2026-06-06,0,0,low,
+R0671,E076,12,902.24,2026-08-19,2026-08-21,0,0,low,
+R0335,E037,12,886.21,2026-08-18,2026-08-20,0,0,low,
+R0380,E043,11,885.01,2026-06-24,2026-06-26,0,0,low,
+R0107,E012,1,884.7,2026-07-01,2026-07-01,0,0,low,
+R0270,E030,1,880.04,2026-09-04,2026-09-04,0,0,low,
+R0128,E014,10,859.64,2026-07-21,2026-07-22,0,0,low,
+R0313,E034,10,856.68,2026-09-30,2026-10-01,0,0,low,
+R0201,E022,10,855.37,2026-10-07,2026-10-09,0,0,low,
+R0467,E053,1,848.09,2026-07-30,2026-07-30,0,0,low,
+R0119,E014,9,834.58,2026-01-05,2026-01-06,0,0,low,
+R0183,E020,11,825.26,2026-11-25,2026-11-27,0,0,low,
+R0431,E049,2,808.69,2026-09-18,2026-09-28,0,0,low,
+R0364,E041,17,808.22,2026-02-16,2026-02-21,0,0,low,
+R0398,E045,15,802.78,2026-11-25,2026-11-27,0,0,low,
+R0612,E069,11,796.84,2026-04-14,2026-04-16,0,0,low,
+R0410,E047,1,777.45,2026-03-04,2026-03-04,0,0,low,
+R0709,E080,8,774.75,2026-06-30,2026-07-01,0,0,low,
+R0484,E055,10,774.64,2026-06-15,2026-06-16,0,0,low,
+R0652,E074,9,772.17,2026-07-15,2026-07-16,0,0,low,
+R0087,E009,10,767.33,2026-09-08,2026-09-09,0,0,low,
+R0113,E013,2,760.6,2026-06-18,2026-06-29,0,0,low,
+R0580,E065,7,732.42,2026-10-19,2026-10-20,0,0,low,
+R0436,E050,2,730.7,2026-03-09,2026-03-10,0,0,low,
+R0492,E056,16,725.91,2026-11-02,2026-11-05,0,0,low,
+R0665,E075,9,707.33,2026-11-03,2026-11-04,0,0,low,
+R0278,E031,7,703.86,2026-08-12,2026-08-13,0,0,low,
+R0193,E022,1,693.55,2026-01-07,2026-01-07,0,0,low,
+R0099,E011,2,677.86,2026-08-11,2026-08-25,0,0,low,
+R0078,E009,16,677.24,2026-01-12,2026-01-15,0,0,low,
+R0549,E062,8,674.29,2026-08-26,2026-08-27,0,0,low,
+R0191,E021,12,662.5,2026-10-14,2026-10-16,0,0,low,
+R0424,E048,3,659.48,2026-09-01,2026-09-15,0,0,low,
+R0622,E070,13,645.36,2026-06-15,2026-06-17,0,0,low,
+R0181,E020,1,641.13,2026-10-23,2026-10-23,0,0,low,
+R0143,E016,1,625.53,2026-03-23,2026-03-23,0,0,low,
+R0578,E065,15,623.49,2026-07-21,2026-07-24,0,0,low,
+R0572,E065,12,615.55,2026-01-07,2026-01-10,0,0,low,
+R0543,E062,14,613.03,2026-04-07,2026-04-10,0,0,low,
+R0167,E019,2,604.15,2026-01-15,2026-01-28,0,0,low,
+R0534,E060,11,597.2,2026-09-09,2026-09-10,0,0,low,
+R0130,E014,11,596.0,2026-09-28,2026-09-30,0,0,low,
+R0164,E018,6,589.34,2026-07-27,2026-07-28,0,0,low,
+R0075,E008,9,586.04,2026-06-30,2026-07-01,0,0,low,
+R0179,E020,1,584.43,2026-08-03,2026-08-03,0,0,low,
+R0645,E073,13,575.56,2026-02-18,2026-02-20,0,0,low,
+R0446,E051,7,568.06,2026-01-20,2026-01-21,0,0,low,
+R0555,E063,11,557.82,2026-05-20,2026-05-21,0,0,low,
+R0122,E014,9,536.51,2026-03-02,2026-03-03,0,0,low,
+R0016,E002,11,528.1,2026-06-09,2026-06-11,0,0,low,
+R0370,E042,1,527.06,2026-01-20,2026-01-20,0,0,low,
+R0430,E049,12,524.6,2026-07-29,2026-07-31,0,0,low,
+R0058,E006,8,521.17,2026-07-07,2026-07-08,0,0,low,
+R0204,E023,12,515.4,2026-03-23,2026-03-25,0,0,low,
+R0142,E016,1,508.81,2026-02-03,2026-02-03,0,0,low,
+R0594,E067,1,508.34,2026-04-13,2026-04-13,0,0,low,
+R0605,E068,1,496.74,2026-11-03,2026-11-03,0,0,low,
+R0093,E010,2,476.98,2026-05-05,2026-05-08,0,0,low,
+R0574,E065,1,476.41,2026-04-09,2026-04-09,0,0,low,
+R0363,E041,1,433.57,2026-01-16,2026-01-16,0,0,low,
+R0259,E029,2,429.58,2026-06-05,2026-06-25,0,0,low,
+R0334,E037,4,426.82,2026-07-13,2026-07-30,0,0,low,
+R0609,E069,1,425.93,2026-02-17,2026-02-17,0,0,low,
+R0028,E003,9,414.55,2026-05-13,2026-05-14,0,0,low,
+R0700,E079,2,409.33,2026-04-06,2026-04-23,0,0,low,
+R0105,E012,1,387.93,2026-05-14,2026-05-14,0,0,low,
+R0273,E031,2,371.04,2026-01-09,2026-01-23,0,0,low,
+R0507,E058,2,370.96,2026-04-03,2026-04-29,0,0,low,
+R0588,E066,1,358.33,2026-10-15,2026-10-15,0,0,low,
+R0199,E022,1,352.05,2026-08-31,2026-08-31,0,0,low,
+R0057,E006,3,351.8,2026-05-08,2026-05-22,0,0,low,
+R0236,E026,4,280.83,2026-06-04,2026-06-12,0,0,low,
+R0375,E042,8,280.18,2026-09-02,2026-09-03,0,0,low,
+R0383,E043,2,277.82,2026-11-09,2026-11-18,0,0,low,
+R0241,E027,2,262.22,2026-04-24,2026-04-27,0,0,low,
+R0133,E015,2,261.03,2026-05-11,2026-05-29,0,0,low,
+R0340,E038,2,244.04,2026-06-18,2026-06-24,0,0,low,
+R0039,E004,1,239.69,2026-07-21,2026-07-21,0,0,low,
+R0703,E080,3,235.93,2026-03-10,2026-03-18,0,0,low,
+R0648,E073,1,235.89,2026-10-27,2026-10-27,0,0,low,
+R0423,E048,1,235.65,2026-08-11,2026-08-11,0,0,low,
+R0559,E063,1,233.66,2026-09-28,2026-09-28,0,0,low,
+R0525,E060,1,233.25,2026-01-12,2026-01-12,0,0,low,
+R0170,E019,1,231.45,2026-05-14,2026-05-14,0,0,low,
+R0155,E017,1,230.8,2026-08-05,2026-08-05,0,0,low,
+R0502,E057,1,230.3,2026-10-15,2026-10-15,0,0,low,
+R0666,E076,1,230.26,2026-02-03,2026-02-03,0,0,low,
+R0192,E021,2,228.75,2026-11-09,2026-11-17,0,0,low,
+R0615,E069,1,226.84,2026-07-24,2026-07-24,0,0,low,
+R0472,E054,1,226.06,2026-02-09,2026-02-09,0,0,low,
+R0029,E003,1,225.46,2026-05-18,2026-05-18,0,0,low,
+R0208,E023,1,224.12,2026-07-07,2026-07-07,0,0,low,
+R0468,E053,1,222.7,2026-10-12,2026-10-12,0,0,low,
+R0427,E049,1,221.84,2026-03-05,2026-03-05,0,0,low,
+R0501,E057,1,221.83,2026-09-02,2026-09-02,0,0,low,
+R0623,E070,2,221.17,2026-08-13,2026-08-27,0,0,low,
+R0188,E021,1,220.37,2026-06-30,2026-06-30,0,0,low,
+R0319,E035,1,219.94,2026-09-17,2026-09-17,0,0,low,
+R0065,E007,1,219.7,2026-03-16,2026-03-16,0,0,low,
+R0616,E069,1,218.97,2026-08-21,2026-08-21,0,0,low,
+R0350,E039,1,218.76,2026-09-29,2026-09-29,0,0,low,
+R0385,E044,1,218.16,2026-05-07,2026-05-07,0,0,low,
+R0023,E002,6,217.83,2026-11-18,2026-11-19,0,0,low,
+R0362,E040,1,217.83,2026-10-16,2026-10-16,0,0,low,
+R0640,E072,1,216.25,2026-05-27,2026-05-27,0,0,low,
+R0660,E075,1,216.23,2026-06-04,2026-06-04,0,0,low,
+R0120,E014,1,215.86,2026-02-18,2026-02-18,0,0,low,
+R0582,E065,1,213.37,2026-11-19,2026-11-19,0,0,low,
+R0651,E074,1,213.35,2026-01-20,2026-01-20,0,0,low,
+R0482,E055,1,212.05,2026-03-18,2026-03-18,0,0,low,
+R0046,E005,1,211.73,2026-04-07,2026-04-07,0,0,low,
+R0307,E034,1,210.84,2026-06-09,2026-06-09,0,0,low,
+R0067,E007,1,207.69,2026-04-22,2026-04-22,0,0,low,
+R0365,E041,2,204.56,2026-03-11,2026-03-18,0,0,low,
+R0546,E062,1,202.53,2026-05-13,2026-05-13,0,0,low,
+R0493,E056,2,201.92,2026-11-18,2026-11-26,0,0,low,
+R0711,E080,1,201.81,2026-10-20,2026-10-20,0,0,low,
+R0540,E061,1,201.57,2026-06-03,2026-06-03,0,0,low,
+R0088,E010,1,201.17,2026-03-05,2026-03-05,0,0,low,
+R0242,E027,1,201.16,2026-06-17,2026-06-17,0,0,low,
+R0096,E011,1,200.16,2026-03-24,2026-03-24,0,0,low,
+R0267,E030,1,199.67,2026-05-20,2026-05-20,0,0,low,
+R0318,E035,1,197.67,2026-08-03,2026-08-03,0,0,low,
+R0182,E020,1,197.61,2026-11-12,2026-11-12,0,0,low,
+R0434,E050,1,196.03,2026-01-28,2026-01-28,0,0,low,
+R0018,E002,1,195.46,2026-08-04,2026-08-04,0,0,low,
+R0038,E004,1,194.44,2026-05-04,2026-05-04,0,0,low,
+R0528,E060,2,193.39,2026-04-06,2026-04-13,0,0,low,
+R0189,E021,1,192.89,2026-07-16,2026-07-16,0,0,low,
+R0061,E006,1,188.67,2026-08-21,2026-08-21,0,0,low,
+R0178,E020,1,187.36,2026-06-29,2026-06-29,0,0,low,
+R0097,E011,1,186.37,2026-05-08,2026-05-08,0,0,low,
+R0494,E057,1,184.86,2026-02-25,2026-02-25,0,0,low,
+R0136,E015,1,183.69,2026-07-07,2026-07-07,0,0,low,
+R0332,E037,1,183.2,2026-05-06,2026-05-06,0,0,low,
+R0306,E034,1,180.5,2026-05-04,2026-05-04,0,0,low,
+R0001,E001,1,176.5,2026-02-19,2026-02-19,0,0,low,
+R0367,E041,1,176.24,2026-06-23,2026-06-23,0,0,low,
+R0026,E003,1,169.03,2026-02-16,2026-02-16,0,0,low,
+R0341,E038,1,162.49,2026-07-03,2026-07-03,0,0,low,
+R0342,E038,1,161.98,2026-08-07,2026-08-07,0,0,low,
+R0124,E014,1,160.67,2026-04-22,2026-04-22,0,0,low,
+R0153,E017,1,159.61,2026-05-27,2026-05-27,0,0,low,
+R0643,E072,1,158.84,2026-09-24,2026-09-24,0,0,low,
+R0611,E069,2,156.97,2026-04-10,2026-04-27,0,0,low,
+R0515,E059,1,156.46,2026-02-12,2026-02-12,0,0,low,
+R0203,E023,1,154.83,2026-03-20,2026-03-20,0,0,low,
+R0154,E017,1,154.71,2026-07-31,2026-07-31,0,0,low,
+R0564,E064,1,154.65,2026-01-30,2026-01-30,0,0,low,
+R0279,E031,1,154.14,2026-09-04,2026-09-04,0,0,low,
+R0109,E012,1,152.32,2026-10-20,2026-10-20,0,0,low,
+R0441,E050,1,149.94,2026-10-02,2026-10-02,0,0,low,
+R0670,E076,1,148.86,2026-07-20,2026-07-20,0,0,low,
+R0604,E068,1,148.47,2026-09-21,2026-09-21,0,0,low,
+R0702,E079,1,148.17,2026-10-08,2026-10-08,0,0,low,
+R0311,E034,1,146.32,2026-08-13,2026-08-13,0,0,low,
+R0646,E073,1,142.79,2026-07-13,2026-07-13,0,0,low,
+R0139,E015,1,141.97,2026-10-28,2026-10-28,0,0,low,
+R0247,E028,1,141.42,2026-01-06,2026-01-06,0,0,low,
+R0650,E073,1,140.55,2026-11-09,2026-11-09,0,0,low,
+R0533,E060,1,140.18,2026-09-02,2026-09-02,0,0,low,
+R0070,E007,1,139.71,2026-07-09,2026-07-09,0,0,low,
+R0547,E062,1,139.47,2026-06-18,2026-06-18,0,0,low,
+R0397,E045,1,138.5,2026-08-05,2026-08-05,0,0,low,
+R0519,E059,1,137.33,2026-06-18,2026-06-18,0,0,low,
+R0552,E062,1,137.32,2026-11-09,2026-11-09,0,0,low,
+R0316,E035,1,136.83,2026-03-18,2026-03-18,0,0,low,
+R0166,E018,1,136.14,2026-11-09,2026-11-09,0,0,low,
+R0571,E064,1,136.13,2026-10-07,2026-10-07,0,0,low,
+R0261,E029,1,135.21,2026-09-09,2026-09-09,0,0,low,
+R0658,E075,1,133.29,2026-03-24,2026-03-24,0,0,low,
+R0101,E011,1,132.22,2026-10-21,2026-10-21,0,0,low,
+R0094,E010,1,131.94,2026-10-13,2026-10-13,0,0,low,
+R0641,E072,1,131.72,2026-07-10,2026-07-10,0,0,low,
+R0486,E055,1,131.06,2026-09-28,2026-09-28,0,0,low,
+R0466,E053,1,130.46,2026-06-24,2026-06-24,0,0,low,
+R0698,E079,1,130.28,2026-02-27,2026-02-27,0,0,low,
+R0349,E039,1,129.45,2026-05-19,2026-05-19,0,0,low,
+R0443,E050,1,129.31,2026-11-12,2026-11-12,0,0,low,
+R0359,E040,2,128.25,2026-05-11,2026-05-13,0,0,low,
+R0573,E065,1,128.07,2026-01-26,2026-01-26,0,0,low,
+R0710,E080,1,125.86,2026-07-08,2026-07-08,0,0,low,
+R0140,E016,1,124.59,2026-01-05,2026-01-05,0,0,low,
+R0011,E001,1,122.86,2026-11-10,2026-11-10,0,0,low,
+R0619,E070,1,121.46,2026-01-06,2026-01-06,0,0,low,
+R0336,E037,1,121.31,2026-11-02,2026-11-02,0,0,low,
+R0402,E046,1,121.08,2026-02-12,2026-02-12,0,0,low,
+R0159,E018,3,120.33,2026-02-12,2026-02-17,0,0,low,
+R0044,E005,1,119.33,2026-01-12,2026-01-12,0,0,low,
+R0475,E054,1,116.54,2026-06-22,2026-06-22,0,0,low,
+R0550,E062,1,114.51,2026-09-14,2026-09-14,0,0,low,
+R0451,E051,1,112.67,2026-07-07,2026-07-07,0,0,low,
+R0631,E071,1,111.28,2026-07-09,2026-07-09,0,0,low,
+R0037,E004,1,110.13,2026-04-08,2026-04-08,0,0,low,
+R0644,E073,1,108.76,2026-01-28,2026-01-28,0,0,low,
+R0529,E060,1,105.78,2026-05-08,2026-05-08,0,0,low,
+R0025,E003,1,103.67,2026-01-27,2026-01-27,0,0,low,
+R0074,E008,1,103.67,2026-06-01,2026-06-01,0,0,low,
+R0498,E057,1,103.35,2026-05-22,2026-05-22,0,0,low,
+R0429,E049,1,102.53,2026-07-23,2026-07-23,0,0,low,
+R0521,E059,1,101.69,2026-09-01,2026-09-01,0,0,low,
+R0144,E016,1,100.82,2026-05-05,2026-05-05,0,0,low,
+R0597,E067,1,100.56,2026-10-27,2026-10-27,0,0,low,
+R0542,E062,1,98.51,2026-02-03,2026-02-03,0,0,low,
+R0432,E049,1,97.98,2026-10-08,2026-10-08,0,0,low,
+R0079,E009,1,97.88,2026-02-18,2026-02-18,0,0,low,
+R0581,E065,1,95.91,2026-10-29,2026-10-29,0,0,low,
+R0123,E014,1,92.9,2026-03-02,2026-03-02,0,0,low,
+R0677,E077,1,90.91,2026-07-14,2026-07-14,0,0,low,
+R0618,E069,1,89.99,2026-11-02,2026-11-02,0,0,low,
+R0127,E014,1,85.81,2026-07-14,2026-07-14,0,0,low,
+R0063,E007,1,84.22,2026-01-30,2026-01-30,0,0,low,
+R0156,E017,1,80.32,2026-09-17,2026-09-17,0,0,low,
+R0621,E070,1,80.29,2026-06-04,2026-06-04,0,0,low,
+R0536,E061,1,76.14,2026-02-17,2026-02-17,0,0,low,
+R0562,E063,1,75.17,2026-10-28,2026-10-28,0,0,low,
+R0583,E066,1,75.14,2026-04-28,2026-04-28,0,0,low,
+R0476,E054,1,72.79,2026-08-10,2026-08-10,0,0,low,
+R0450,E051,1,71.63,2026-06-03,2026-06-03,0,0,low,
+R0361,E040,1,70.06,2026-09-17,2026-09-17,0,0,low,
+R0186,E021,1,67.98,2026-01-28,2026-01-28,0,0,low,
+R0537,E061,1,67.23,2026-04-15,2026-04-15,0,0,low,
+R0393,E045,1,66.6,2026-05-08,2026-05-08,0,0,low,
+R0137,E015,1,61.95,2026-08-13,2026-08-13,0,0,low,
+R0194,E022,1,60.38,2026-02-18,2026-02-18,0,0,low,
+R0705,E080,1,59.88,2026-04-10,2026-04-10,0,0,low,
+R0438,E050,1,59.23,2026-04-10,2026-04-10,0,0,low,
+R0439,E050,1,59.23,2026-05-11,2026-05-11,0,0,low,
+R0449,E051,1,58.31,2026-04-08,2026-04-08,0,0,low,
+R0131,E015,1,57.41,2026-03-10,2026-03-10,0,0,low,
+R0132,E015,1,57.41,2026-04-10,2026-04-10,0,0,low,
+R0175,E019,2,57.22,2026-11-03,2026-11-03,0,0,low,
+R0053,E006,1,56.84,2026-03-10,2026-03-10,0,0,low,
+R0272,E030,1,55.06,2026-11-09,2026-11-09,0,0,low,
+R0002,E001,1,54.23,2026-03-10,2026-03-10,0,0,low,
+R0004,E001,1,54.23,2026-04-10,2026-04-10,0,0,low,
+R0006,E001,1,54.23,2026-05-11,2026-05-11,0,0,low,
+R0112,E013,1,53.93,2026-05-07,2026-05-07,0,0,low,
+R0160,E018,1,53.78,2026-03-24,2026-03-24,0,0,low,
+R0553,E063,1,53.25,2026-01-12,2026-01-12,0,0,low,
+R0456,E052,1,51.94,2026-03-24,2026-03-24,0,0,low,
+R0280,E031,1,51.52,2026-11-18,2026-11-18,0,0,low,
+R0487,E055,2,50.62,2026-10-15,2026-10-15,0,0,low,
+R0163,E018,1,49.3,2026-07-08,2026-07-08,0,0,low,
+R0511,E058,1,48.21,2026-09-18,2026-09-18,0,0,low,
+R0353,E040,1,45.12,2026-03-10,2026-03-10,0,0,low,
+R0255,E029,3,45.04,2026-02-09,2026-02-26,0,0,low,
+R0675,E077,1,43.12,2026-06-10,2026-06-10,0,0,low,
+R0400,E046,1,37.3,2026-01-05,2026-01-05,0,0,low,
+R0007,E001,2,35.84,2026-06-25,2026-06-25,0,0,low,
+R0697,E079,1,34.85,2026-01-22,2026-01-22,0,0,low,
+R0610,E069,1,34.14,2026-03-10,2026-03-10,0,0,low,
+R0613,E069,1,34.14,2026-05-11,2026-05-11,0,0,low,
+R0049,E005,2,32.78,2026-10-07,2026-10-07,0,0,low,
+R0459,E052,1,32.06,2026-06-22,2026-06-22,0,0,low,
+R0447,E051,1,29.11,2026-02-16,2026-02-16,0,0,low,
+R0084,E009,1,28.64,2026-06-29,2026-06-29,0,0,low,
+R0305,E034,1,28.36,2026-02-16,2026-02-16,0,0,low,
+R0149,E016,1,27.37,2026-11-02,2026-11-02,0,0,low,
+R0296,E033,1,25.68,2026-01-12,2026-01-12,0,0,low,
+R0681,E077,2,24.8,2026-11-11,2026-11-11,0,0,low,
+R0249,E028,1,24.71,2026-02-05,2026-02-05,0,0,low,
+R0150,E017,1,23.99,2026-01-30,2026-01-30,0,0,low,
+R0662,E075,1,23.57,2026-09-09,2026-09-09,0,0,low,
+R0014,E002,1,23.32,2026-04-01,2026-04-01,0,0,low,
+R0392,E045,1,22.98,2026-04-14,2026-04-14,0,0,low,
+R0343,E038,1,20.75,2026-09-23,2026-09-23,0,0,low,
+R0260,E029,1,19.05,2026-08-04,2026-08-04,0,0,low,
+R0672,E077,1,17.34,2026-01-29,2026-01-29,0,0,low,
+R0634,E071,1,15.15,2026-11-10,2026-11-10,0,0,low,
